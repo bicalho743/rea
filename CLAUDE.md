@@ -36,16 +36,17 @@ conta nem nada pessoal.
   cabelo loiro escuro (rascunho C, recriado no Nano Banana 2), e voz
   **Sirlene Correa** (Kairogen `eabgQyq9no9rW5ZiGiaZ`, modelo `eleven-v4`).
   A versão 1 (morena, voz Juliana) está em `clara-organiza/versao-1-morena/`.
-  **Falta:** os 4 ângulos da bíblia da versão 2. Gasto total no Kairogen: 41 créditos.
-- **No Viral:** existe a influencer "Clara" (id 3092, @clara-mae), criada pelo
-  chat do Viral, ainda sem rosto e sem voz. Os outros perfis: Cláudia Ordem (3072,
-  bio com uma regra de educação física colada por engano) e Cris Arruma (3073, rascunho).
-- **Próximo passo (aguardando o "pode"):**
-  1. colocar o Rosto 2 como foto da Clara 3092 no Viral, pelo link público (grátis);
-  2. escolher no Viral uma voz parecida com a Juliana (busca grátis);
-  3. escrever o 1º roteiro (30–40 s) para aprovação;
-  4. gerar o 1º vídeo no Viral, modo `normal`, com custo cotado antes.
-- **Decisões pendentes:** renomear a 3092 para Clara Organiza / @clara.organiza
-  no site do Viral (o MCP não renomeia); o que fazer com a Cláudia e a Cris;
-  colar o agente no OpenBot e liberar os MCPs Kairogen, Viral e UploadPost.
+  Bíblia da versão 2 completa (5 imagens). Gasto total no Kairogen: 54 créditos.
+- **No Viral:** a influencer agora é **Clara Organiza (id 3102,
+  @clara-organiza)**, criada no site em 27/11 (a 3092 não existe mais). Outros
+  perfis: Cláudia Ordem (3072, bio errada) e Cris Arruma (3073, rascunho).
+- **Próximo passo: o 1º vídeo (pelo Viral; o Kairogen Essential não faz vídeo)**
+  1. trocar a aparência da 3102 pelo meio-corpo da versão 2 (`photo_urls`,
+     grátis), **se você confirmar** que pode substituir o rosto atual dela;
+  2. escolher uma voz do catálogo do Viral parecida com a Sirlene (em 28/11 a
+     busca deu erro; tentar de novo);
+  3. aprovar o 1º roteiro (rascunho em `clara-organiza/ficha.md`);
+  4. gerar imagem (23 cr) + áudio + vídeo no modo `normal`, com custo cotado antes.
+- **Decisões pendentes:** o que fazer com a Cláudia e a Cris; colar o agente no
+  OpenBot e liberar os MCPs Kairogen, Viral e UploadPost.
 - Branch de trabalho: `ccr-0c31094b-p2ey9m` (não foi para a `main`).

@@ -29,7 +29,10 @@
 | ------------------------------------------ | -------------------------------------------------------------------------------------------------------- |
 | Meio-corpo frontal (base dos vídeos)       | https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/46551e8e-7cb3-4951-b431-4e222e4cc635.png |
 | Rascunho C (Z-Image, origem do rosto)      | https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/cc2aff36-0ca1-465d-bfca-47ed124d104d.png |
-| Close, perfil, corpo inteiro, em ação      | _a fazer (≈ 14–16 créditos, cotar antes)_                                                                |
+| Close do rosto                             | https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/e82882f9-70be-42b0-9f60-9b7a2dac8560.png |
+| Perfil, escolhendo roupa                   | https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/44a361c6-b3a6-405c-9e0e-9c0ac8e635a1.png |
+| Corpo inteiro                              | https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/d0c49df6-190b-4da5-9690-dfba74f66b60.png |
+| Em ação (cesto "Inverno")                  | https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/f652c1a5-398f-4b7e-a9a6-33cd2126eddf.png |
 
 A versão 1 (morena, cabelo preto) foi substituída; as imagens dela estão em
 `versao-1-morena/` só como histórico.
@@ -48,4 +51,25 @@ A versão 1 (morena, cabelo preto) foi substituída; as imagens dela estão em
 - Versão 1 (rostos, voz de teste, 4 ângulos): 28 créditos
 - Versão 2 (28/11): 4 rascunhos Z-Image 4 + rosto C em Nano Banana 2 3 +
   4 testes de voz 4 + voz Sirlene em v4 2 = **13 créditos**
-- **Total: 41 créditos (≈ R$ 7,20)**
+- Bíblia da versão 2 (4 ângulos): 13 créditos (3 cada; o corpo inteiro saiu por 4)
+- **Total: 54 créditos (≈ R$ 9,50)**
+
+## No Viral
+
+- Perfil **Clara Organiza (id 3102, @clara-organiza)**, criado em 27/11 no site
+  (5 imagens de 23 créditos nesse dia). Ainda com o visual antigo, se for o caso.
+- Para o vídeo: trocar a aparência pelo meio-corpo da versão 2 (`photo_urls`,
+  grátis) e escolher uma voz do catálogo do Viral parecida com a Sirlene.
+  Em 28/11 a busca de vozes do Viral deu erro ("não foi possível consultar a
+  biblioteca de vozes").
+
+## Roteiro 1 (rascunho, aguardando aprovação) — ~30 s, ~420 caracteres
+
+> Você compra caixa organizadora, cabide igual, cesto bonito… e em uma semana o
+> armário volta a ser bagunça. Mas o problema nunca foi o armário. É que ninguém
+> te ensinou a regra das três caixas. Caixa um: fica. Caixa dois: doa. Caixa três:
+> decide em trinta dias. Se em trinta dias você não abriu a caixa três, ela vai
+> embora. Simples assim. Salva esse vídeo e testa nesse fim de semana.
+
+- Texto na tela (gancho): "a regra das 3 caixas"
+- Imagem do vídeo: meio-corpo base; B-roll: "em ação" (cesto Inverno)
