@@ -47,6 +47,10 @@ conta nem nada pessoal.
      busca deu erro; tentar de novo);
   3. aprovar o 1º roteiro (rascunho em `clara-organiza/ficha.md`);
   4. gerar imagem (23 cr) + áudio + vídeo no modo `normal`, com custo cotado antes.
+- **Reel "Preço mínimo"** (@comecarcomoorganizer, 28/11 11:01 BRT): feito e
+  publicado pelo agente **Estúdio do OpenBot** (via API do Upload-Post), não por
+  uma sessão do Claude. Nova versão com a Clara loira + voz Sirlene: pedir ao
+  Estúdio no OpenBot (mensagem pronta na conversa de 28/11).
 - **Decisões pendentes:** o que fazer com a Cláudia e a Cris; colar o agente no
   OpenBot e liberar os MCPs Kairogen, Viral e UploadPost.
 - Branch de trabalho: `ccr-0c31094b-p2ey9m` (não foi para a `main`).
