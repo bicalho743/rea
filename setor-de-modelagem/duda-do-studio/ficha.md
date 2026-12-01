@@ -27,7 +27,9 @@ Perfil de nicho (não é o principal) para o **Meu Studio em Dia**.
 
 ## Voz
 
-_a escolher_
+- **Alice (Brazilian Creator)** — Kairogen/ElevenLabs `voice_id: xMGbstDe7gGBMg3DqxOc`
+  (animada e próxima, voz de criadora de conteúdo).
+- Modelo: `eleven-v4` (mais natural; o `eleven-v4-turbo` custa metade).
 
 ## Gastos (Kairogen)
 
