@@ -24,33 +24,46 @@ conta nem nada pessoal.
 - `setor-de-modelagem/analise-viral.md`: o que descobrimos sobre o Viral e os custos.
 - `setor-de-modelagem/agente-openbot.md`: instruções para colar no Bot do OpenBot.
 - `setor-de-modelagem/clara-organiza/ficha.md`: ficha, voz e bíblia de imagens.
+- `setor-de-modelagem/clara-organiza/pedido-estudio-openbot.md`: pedido do Reel "Preço mínimo" para o OpenBot e o plano B.
 - `setor-de-modelagem/clara-organiza/imagens/`: imagens da versão 2 (as da versão 1 em `versao-1-morena/`), e os rostos não
   escolhidos (prévias; originais no CDN do Kairogen, links na ficha).
 - `setor-de-modelagem/ferramentas/`: scripts usados na análise do APK.
 - Para rodar o REA: `npm ci` e `npm run build:cached` (Node 22, ver `.nvmrc`).
 
-## Onde paramos (28/11/2026)
+## Onde paramos (01/12/2026)
 
-- **Pronto:** análise do Viral; agente Setor de Modelagem escrito.
-- **Clara Organiza, versão 2 (28/11):** rosto novo, mais comum, de ~45 anos e
-  cabelo loiro escuro (rascunho C, recriado no Nano Banana 2), e voz
-  **Sirlene Correa** (Kairogen `eabgQyq9no9rW5ZiGiaZ`, modelo `eleven-v4`).
-  A versão 1 (morena, voz Juliana) está em `clara-organiza/versao-1-morena/`.
-  Bíblia da versão 2 completa (5 imagens). Gasto total no Kairogen: 54 créditos.
-- **No Viral:** a influencer agora é **Clara Organiza (id 3102,
-  @clara-organiza)**, criada no site em 27/11 (a 3092 não existe mais). Outros
-  perfis: Cláudia Ordem (3072, bio errada) e Cris Arruma (3073, rascunho).
-- **Próximo passo: o 1º vídeo (pelo Viral; o Kairogen Essential não faz vídeo)**
-  1. trocar a aparência da 3102 pelo meio-corpo da versão 2 (`photo_urls`,
-     grátis), **se você confirmar** que pode substituir o rosto atual dela;
-  2. escolher uma voz do catálogo do Viral parecida com a Sirlene (em 28/11 a
-     busca deu erro; tentar de novo);
-  3. aprovar o 1º roteiro (rascunho em `clara-organiza/ficha.md`);
-  4. gerar imagem (23 cr) + áudio + vídeo no modo `normal`, com custo cotado antes.
-- **Reel "Preço mínimo"** (@comecarcomoorganizer, 28/11 11:01 BRT): feito e
-  publicado pelo agente **Estúdio do OpenBot** (via API do Upload-Post), não por
-  uma sessão do Claude. Nova versão com a Clara loira + voz Sirlene: pedir ao
-  Estúdio no OpenBot (mensagem pronta na conversa de 28/11).
-- **Decisões pendentes:** o que fazer com a Cláudia e a Cris; colar o agente no
-  OpenBot e liberar os MCPs Kairogen, Viral e UploadPost.
-- Branch de trabalho: `ccr-0c31094b-p2ey9m` (não foi para a `main`).
+**Pronto**
+- Análise do Viral (`analise-viral.md`) e agente Setor de Modelagem para o
+  OpenBot (`agente-openbot.md`).
+- **Clara Organiza, versão 2 (28/11):** mulher comum de ~45 anos, cabelo loiro
+  escuro ondulado, blazer taupe, closet de fundo. Bíblia de 5 imagens completa
+  (`clara-organiza/imagens/`, links em `ficha.md`) e **foto de perfil quadrada**
+  `imagens/perfil-clara-1080.jpg` (30/11, já entregue).
+- **Voz:** **Sirlene Correa**, Kairogen `eabgQyq9no9rW5ZiGiaZ`, modelo `eleven-v4`.
+- Versão 1 (morena, voz Juliana) guardada em `clara-organiza/versao-1-morena/`.
+- Gasto total no Kairogen com a Clara: 54 créditos (≈ R$ 9,50).
+
+**Em andamento**
+- **Reel "Preço mínimo" com a Clara nova.** O Reel original (@comecarcomoorganizer,
+  28/11 11:01) foi feito e publicado pelo **Estúdio do OpenBot**, via API do
+  Upload-Post, e não por uma sessão do Claude. O pedido pronto para colar no
+  OpenBot está em `clara-organiza/pedido-estudio-openbot.md`. Se o Estúdio não
+  conseguir, o **plano B** (fotos + voz Sirlene + legendas montadas com ffmpeg,
+  5 créditos) está no mesmo arquivo.
+
+**No Viral**
+- Influencer **Clara Organiza (id 3102, @clara-organiza)**, criada no site em 27/11,
+  ainda com outro rosto (morena de cabelo curto) e sem vídeo nem roteiro.
+- Para um vídeo com lipsync pelo Viral: trocar a aparência pela foto base nova
+  (`photo_urls`, grátis, **só com o ok**) e escolher uma voz do catálogo do Viral
+  (a Sirlene não funciona lá; em 28/11 a busca de vozes deu erro).
+- Outros perfis: Cláudia Ordem (3072, bio errada) e Cris Arruma (3073, rascunho).
+
+**Decisões pendentes**
+- Reel novo: pelo Estúdio do OpenBot ou pelo plano B?
+- Trocar ou não o rosto da 3102 no Viral.
+- O que fazer com a Cláudia (3072) e a Cris (3073).
+- Colar o agente Setor de Modelagem no OpenBot e liberar os MCPs Kairogen, Viral
+  e UploadPost.
+
+Branch de trabalho: `ccr-0c31094b-p2ey9m` (não foi para a `main`).
