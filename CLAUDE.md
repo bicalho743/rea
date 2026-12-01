@@ -43,13 +43,15 @@ conta nem nada pessoal.
 - Versão 1 (morena, voz Juliana) guardada em `clara-organiza/versao-1-morena/`.
 - Gasto total no Kairogen com a Clara: 54 créditos (≈ R$ 9,50).
 
-**Em andamento**
-- **Reel "Preço mínimo" com a Clara nova.** O Reel original (@comecarcomoorganizer,
-  28/11 11:01) foi feito e publicado pelo **Estúdio do OpenBot**, via API do
-  Upload-Post, e não por uma sessão do Claude. O pedido pronto para colar no
-  OpenBot está em `clara-organiza/pedido-estudio-openbot.md`. Se o Estúdio não
-  conseguir, o **plano B** (fotos + voz Sirlene + legendas montadas com ffmpeg,
-  5 créditos) está no mesmo arquivo.
+**Publicado**
+- **Reel "Preço mínimo", nova versão: feita pelo Estúdio do OpenBot e publicada**
+  em 30/11 às 11:01 (Brasília) no @comecarcomoorganizer:
+  https://www.instagram.com/reel/DgXkgnxga8S/ , mais 7 stories entre 11:05 e
+  11:11. O original saiu em 28/11 (https://www.instagram.com/reel/DgSa2EupUDt/).
+  Os dois foram enviados pelo OpenBot via API do Upload-Post, não por uma sessão
+  do Claude. A produção dos vídeos da Clara fica com o OpenBot; esta sessão
+  cuida da ficha, da bíblia e das decisões. O pedido usado está em
+  `clara-organiza/pedido-estudio-openbot.md` (o plano B de lá não foi usado).
 
 **No Viral**
 - Influencer **Clara Organiza (id 3102, @clara-organiza)**, criada no site em 27/11,
@@ -60,7 +62,6 @@ conta nem nada pessoal.
 - Outros perfis: Cláudia Ordem (3072, bio errada) e Cris Arruma (3073, rascunho).
 
 **Decisões pendentes**
-- Reel novo: pelo Estúdio do OpenBot ou pelo plano B?
 - Trocar ou não o rosto da 3102 no Viral.
 - O que fazer com a Cláudia (3072) e a Cris (3073).
 - Colar o agente Setor de Modelagem no OpenBot e liberar os MCPs Kairogen, Viral
