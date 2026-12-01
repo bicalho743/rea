@@ -61,6 +61,13 @@ conta nem nada pessoal.
   créditos). Próximo: colar `duda-do-studio/pedido-estudio-openbot.md` no OpenBot
   para o Estúdio fazer o 1º vídeo.
 
+**Modelos de imagem (01/12)**
+- Moda praia (biquíni) com foto de referência: o **Nano Banana 2** falhou com a
+  Clara (créditos devolvidos); o **Seedream 4.5** (`seedream-v4-5`, 3 créditos,
+  `size 1440*2560`) gerou a Duda de biquíni na praia sem problema. Usar o Seedream
+  para moda praia; o Nano Banana segue para o resto. Plano B: Flux 2 Pro (4 cr).
+- Conteúdo sensual ou nu das personagens: não fazer, em nenhuma ferramenta.
+
 **No Viral**
 - Influencer **Clara Organiza (id 3102, @clara-organiza)**, criada no site em 27/11,
   ainda com outro rosto (morena de cabelo curto) e sem vídeo nem roteiro.

@@ -27,6 +27,7 @@ Perfil de nicho (não é o principal) para o **Meu Studio em Dia**.
 | Perfil, arrumando esmaltes | https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/8fbf4975-d4c0-495f-9453-3ae64a40f966.png |
 | Corpo inteiro (jeans e tênis branco) | https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/f2e95f5c-e8cb-45b0-a8eb-47e99f808dbc.png |
 | Em ação, olhando a agenda no celular | https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/b311ae02-42df-471b-beb6-2f4f1be55469.png |
+| Praia, biquíni coral, mostrando as unhas (Seedream 4.5) | https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/bcb3e12d-4af9-4aa4-bdcb-0fa34899c3ae.jpg |
 | Rascunho B (Z-Image, origem do rosto) | https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/2aa44c72-93ce-4ac4-b067-5b7898539232.png |
 
 ## Voz
@@ -42,4 +43,5 @@ Perfil de nicho (não é o principal) para o **Meu Studio em Dia**.
 - Rosto B em Nano Banana 2: 3 créditos
 - Fala de teste (eleven-v4): 2 créditos
 - 4 ângulos da bíblia: 12 créditos
-- **Total: 21 créditos (≈ R$ 3,70)**
+- Praia de biquíni (Seedream 4.5): 3 créditos
+- **Total: 24 créditos (≈ R$ 4,20)**
