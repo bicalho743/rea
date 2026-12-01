@@ -27,6 +27,7 @@ conta nem nada pessoal.
 - `setor-de-modelagem/clara-organiza/pedido-estudio-openbot.md`: pedido do Reel "Preço mínimo" para o OpenBot e o plano B.
 - `setor-de-modelagem/clara-organiza/imagens/`: imagens da versão 2 (as da versão 1 em `versao-1-morena/`), e os rostos não
   escolhidos (prévias; originais no CDN do Kairogen, links na ficha).
+- `setor-de-modelagem/duda-do-studio/`: perfil de nicho do Meu Studio em Dia (ficha e imagens).
 - `setor-de-modelagem/ferramentas/`: scripts usados na análise do APK.
 - Para rodar o REA: `npm ci` e `npm run build:cached` (Node 22, ver `.nvmrc`).
 
@@ -52,6 +53,11 @@ conta nem nada pessoal.
   do Claude. A produção dos vídeos da Clara fica com o OpenBot; esta sessão
   cuida da ficha, da bíblia e das decisões. O pedido usado está em
   `clara-organiza/pedido-estudio-openbot.md` (o plano B de lá não foi usado).
+
+**Em andamento (01/12)**
+- **Duda do Studio (@dudadostudio):** perfil de nicho para o Meu Studio em Dia.
+  Rosto escolhido (rascunho B, recriado no Nano Banana 2). Falta escolher a voz
+  e fazer os ângulos da bíblia. Vídeos: produzir pelo Estúdio do OpenBot.
 
 **No Viral**
 - Influencer **Clara Organiza (id 3102, @clara-organiza)**, criada no site em 27/11,
