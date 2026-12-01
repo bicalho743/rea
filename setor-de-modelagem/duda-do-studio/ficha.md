@@ -30,6 +30,20 @@ Perfil de nicho (não é o principal) para o **Meu Studio em Dia**.
 | Praia, biquíni coral, mostrando as unhas (Seedream 4.5) | https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/bcb3e12d-4af9-4aa4-bdcb-0fa34899c3ae.jpg |
 | Rascunho B (Z-Image, origem do rosto) | https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/2aa44c72-93ce-4ac4-b067-5b7898539232.png |
 
+## Praia (Seedream 4.5) — 01/12/2026
+
+Mesma Duda, biquíni coral, praia com canga colorida e guarda-sol. Gerar moda praia
+sempre no **Seedream 4.5** (`seedream-v4-5`, size `1440*2560`), com as duas
+referências: a base do studio (rosto) e a foto de praia base (biquíni e cenário).
+
+| Imagem | URL |
+| --- | --- |
+| Base: sentada na canga mostrando as unhas | https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/bcb3e12d-4af9-4aa4-bdcb-0fa34899c3ae.jpg |
+| Close sorrindo, mar desfocado | https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/0fe265e7-6ccc-40dc-b1b1-cf3ef6bd2db5.jpg |
+| Perfil olhando o mar | https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/4a7da5ae-6cdd-4e28-929c-1710404bda11.jpg |
+| Corpo inteiro andando na areia | https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/414e833d-5387-4807-b9a6-2418a794e8f2.jpg |
+| Tomando água de coco, unhas aparecendo | https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/cf2a126c-696f-494a-b855-f0a815eb903b.jpg |
+
 ## Voz
 
 - **Alice (Brazilian Creator)** — Kairogen/ElevenLabs `voice_id: xMGbstDe7gGBMg3DqxOc`
@@ -44,4 +58,5 @@ Perfil de nicho (não é o principal) para o **Meu Studio em Dia**.
 - Fala de teste (eleven-v4): 2 créditos
 - 4 ângulos da bíblia: 12 créditos
 - Praia de biquíni (Seedream 4.5): 3 créditos
-- **Total: 24 créditos (≈ R$ 4,20)**
+- Bíblia de praia, 4 ângulos (Seedream 4.5): 12 créditos
+- **Total: 36 créditos (≈ R$ 6,30)**
