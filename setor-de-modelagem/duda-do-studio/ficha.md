@@ -43,6 +43,7 @@ referências: a base do studio (rosto) e a foto de praia base (biquíni e cenár
 | Perfil olhando o mar | https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/4a7da5ae-6cdd-4e28-929c-1710404bda11.jpg |
 | Corpo inteiro andando na areia | https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/414e833d-5387-4807-b9a6-2418a794e8f2.jpg |
 | Tomando água de coco, unhas aparecendo | https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/cf2a126c-696f-494a-b855-f0a815eb903b.jpg |
+| Corpo inteiro de costas, indo para o mar | https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/e5ab6e8b-39ff-41cd-b686-668f530d6771.jpg |
 
 ## Voz
 
@@ -59,4 +60,5 @@ referências: a base do studio (rosto) e a foto de praia base (biquíni e cenár
 - 4 ângulos da bíblia: 12 créditos
 - Praia de biquíni (Seedream 4.5): 3 créditos
 - Bíblia de praia, 4 ângulos (Seedream 4.5): 12 créditos
-- **Total: 36 créditos (≈ R$ 6,30)**
+- Corpo inteiro de costas na praia (Seedream 4.5): 3 créditos
+- **Total: 39 créditos (≈ R$ 6,80)**
