@@ -23,6 +23,10 @@ Perfil de nicho (não é o principal) para o **Meu Studio em Dia**.
 | Imagem | URL |
 | --- | --- |
 | Meio-corpo (base) | https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/a069c539-9f51-4fb4-b48b-dd6d1a62669b.png |
+| Close | https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/8e8c11e3-3ace-42f4-a560-7255275fedd4.png |
+| Perfil, arrumando esmaltes | https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/8fbf4975-d4c0-495f-9453-3ae64a40f966.png |
+| Corpo inteiro (jeans e tênis branco) | https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/f2e95f5c-e8cb-45b0-a8eb-47e99f808dbc.png |
+| Em ação, olhando a agenda no celular | https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/b311ae02-42df-471b-beb6-2f4f1be55469.png |
 | Rascunho B (Z-Image, origem do rosto) | https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/2aa44c72-93ce-4ac4-b067-5b7898539232.png |
 
 ## Voz
@@ -30,9 +34,12 @@ Perfil de nicho (não é o principal) para o **Meu Studio em Dia**.
 - **Alice (Brazilian Creator)** — Kairogen/ElevenLabs `voice_id: xMGbstDe7gGBMg3DqxOc`
   (animada e próxima, voz de criadora de conteúdo).
 - Modelo: `eleven-v4` (mais natural; o `eleven-v4-turbo` custa metade).
+- Teste: https://cdn.kairogen.ai/audio-generations/6a8c9aab38abea40bd3697e3/6b0ece3bbf22b2a2cfc28a90/speech.mp3
 
 ## Gastos (Kairogen)
 
 - 4 rascunhos Z-Image: 4 créditos
 - Rosto B em Nano Banana 2: 3 créditos
-- **Total: 7 créditos**
+- Fala de teste (eleven-v4): 2 créditos
+- 4 ângulos da bíblia: 12 créditos
+- **Total: 21 créditos (≈ R$ 3,70)**

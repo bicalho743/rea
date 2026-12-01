@@ -57,7 +57,9 @@ conta nem nada pessoal.
 **Em andamento (01/12)**
 - **Duda do Studio (@dudadostudio):** perfil de nicho para o Meu Studio em Dia.
   Rosto escolhido (rascunho B, recriado no Nano Banana 2) e voz **Alice**
-  (Kairogen `xMGbstDe7gGBMg3DqxOc`). Falta fazer os ângulos da bíblia. Vídeos: produzir pelo Estúdio do OpenBot.
+  (Kairogen `xMGbstDe7gGBMg3DqxOc`). Bíblia de 5 imagens completa (gasto: 21
+  créditos). Próximo: colar `duda-do-studio/pedido-estudio-openbot.md` no OpenBot
+  para o Estúdio fazer o 1º vídeo.
 
 **No Viral**
 - Influencer **Clara Organiza (id 3102, @clara-organiza)**, criada no site em 27/11,
