@@ -62,3 +62,21 @@ referências: a base do studio (rosto) e a foto de praia base (biquíni e cenár
 - Bíblia de praia, 4 ângulos (Seedream 4.5): 12 créditos
 - Corpo inteiro de costas na praia (Seedream 4.5): 3 créditos
 - **Total: 39 créditos (≈ R$ 6,80)**
+
+## Perfil do Instagram
+
+- Foto: `imagens/perfil-duda-1080.jpg` (quadrada, 1080×1080, recorte do close).
+- Nome (campo "Nome", entra na busca): `Duda do Studio | agenda de quem atende`
+- Usuário: `@dudadostudio` (conferir se está livre)
+- Categoria: Criador(a) de conteúdo
+- Bio (até 150 caracteres):
+
+```
+Atendo sozinha com hora marcada 💅
+Agenda, cliente que falta e preço sem drama
+Rotina real de studio pequeno
+👇 Minha agenda organizada
+```
+
+- Link: página do Meu Studio em Dia (com UTM do perfil, se usar).
+- Destaques sugeridos: Agenda · Faltas · Preço · Rotina · Meu Studio
