@@ -12,6 +12,12 @@ Personagem: Duda Nunes, ~30 anos, profissional da beleza que atende sozinha com 
 - Corpo inteiro: https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/f2e95f5c-e8cb-45b0-a8eb-47e99f808dbc.png
 - Em ação, olhando a agenda no celular: https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/b311ae02-42df-471b-beb6-2f4f1be55469.png
 
+Fotos de praia (biquíni coral), para cenas de fim de semana ou de descanso. Se gerar imagens novas de praia, use o modelo Seedream 4.5 (o Nano Banana bloqueia moda praia com foto de referência):
+- Mostrando as unhas na canga: https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/bcb3e12d-4af9-4aa4-bdcb-0fa34899c3ae.jpg
+- Close sorrindo: https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/0fe265e7-6ccc-40dc-b1b1-cf3ef6bd2db5.jpg
+- Andando na areia: https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/414e833d-5387-4807-b9a6-2418a794e8f2.jpg
+- De costas indo para o mar: https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/e5ab6e8b-39ff-41cd-b686-668f530d6771.jpg
+
 Voz: Alice (ElevenLabs/Kairogen, voice_id xMGbstDe7gGBMg3DqxOc, modelo eleven-v4).
 
 Formato: ela falando para a câmera com gestos naturais (lipsync), com cortes para as telas reais do Meu Studio em Dia, voltando para ela na chamada final.
