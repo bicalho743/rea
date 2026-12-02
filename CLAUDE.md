@@ -28,6 +28,7 @@ conta nem nada pessoal.
 - `setor-de-modelagem/clara-organiza/imagens/`: imagens da versão 2 (as da versão 1 em `versao-1-morena/`), e os rostos não
   escolhidos (prévias; originais no CDN do Kairogen, links na ficha).
 - `setor-de-modelagem/duda-do-studio/`: perfil de nicho do Meu Studio em Dia (ficha e imagens).
+- `setor-de-modelagem/frei-miguel/`: roteiros da semana 1 do Frei Miguel no TikTok e pedido para o OpenBot.
 - `setor-de-modelagem/ferramentas/`: scripts usados na análise do APK.
 - Para rodar o REA: `npm ci` e `npm run build:cached` (Node 22, ver `.nvmrc`).
 
@@ -60,6 +61,12 @@ conta nem nada pessoal.
   (Kairogen `xMGbstDe7gGBMg3DqxOc`). Bíblia de 5 imagens completa (gasto: 21
   créditos). Próximo: colar `duda-do-studio/pedido-estudio-openbot.md` no OpenBot
   para o Estúdio fazer o 1º vídeo.
+
+- **Frei Miguel (TikTok, meta 10 mil):** plano e 14 roteiros curtos com ganchos
+  fortes em `frei-miguel/roteiros-semana-1.md` (02/12). Produção pelo Estúdio do
+  OpenBot (`frei-miguel/pedido-estudio-openbot.md`). Personagem de IA: rótulo de
+  IA ligado, sem prometer milagre, sem pedir doação. Falta: métricas reais
+  (o conector Upload-Post pediu login de novo em 02/12).
 
 **Modelos de imagem (01/12)**
 - Moda praia (biquíni) com foto de referência: o **Nano Banana 2** falhou com a
