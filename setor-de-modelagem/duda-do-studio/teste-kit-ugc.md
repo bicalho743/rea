@@ -27,8 +27,11 @@ pronta e **aviso no celular** antes de cada atendimento.
 
 > …Sabe como é, né? Você tá cansada, já atendeu o dia todo. Agora eu mando o meu
 > link de agendamento. A cliente escolhe o serviço, o dia e o horário livre, e o
-> pedido cai direto no app. Eu só aceito. Se quiser, aceita sozinho. Link na bio,
-> testa aí.
+> pedido cai direto no app. Eu só aceito. Quer conhecer? Comenta QUERO que eu te
+> mando.
+
+**Escolhido (09/12):** gancho 1 + "Comenta QUERO", com resposta automática por
+DM no Instagram (Upload-Post, regra de comentário com a palavra "quero").
 
 - Palavras: ~50 com o gancho.
 - Texto na tela: o gancho em até 6 palavras ("TEM HORÁRIO AMANHÃ? 22h…").
