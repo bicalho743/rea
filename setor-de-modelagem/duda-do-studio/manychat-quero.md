@@ -1,8 +1,8 @@
 # ManyChat: automação "Comenta QUERO" da Duda (@belezaquelucra_pro)
 
-Substitui a regra do Upload-Post (`rule_c202e140e6e44c43be2a9250`), que só manda
-DM. **Quando o fluxo do ManyChat estiver ligado, pausar a regra do Upload-Post**,
-senão a pessoa recebe duas DMs.
+Substitui a regra do Upload-Post (`rule_c202e140e6e44c43be2a9250`), que só mandava
+DM. **Essa regra foi EXCLUÍDA em 09/12/2026** a pedido do Solano: até o ManyChat
+ficar no ar, ninguém responde o "quero" automaticamente.
 
 ## Passo a passo (ManyChat Pro)
 
@@ -20,7 +20,6 @@ senão a pessoa recebe duas DMs.
    `quero` (para o Story do vídeo).
 6. Montar a sequência de DMs abaixo.
 7. **Set Live.** Testar comentando "quero" com outra conta (que não segue e que segue).
-8. Avisar o Claude para **pausar a regra do Upload-Post**.
 
 ## Respostas públicas no comentário (sorteadas)
 
