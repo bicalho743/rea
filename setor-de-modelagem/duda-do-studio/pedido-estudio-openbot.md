@@ -12,13 +12,13 @@ Referência extra do rosto (foto base): https://cdn.kairogen.ai/gallery/images/6
 Voz: Alice (ElevenLabs/Kairogen, voice_id xMGbstDe7gGBMg3DqxOc, modelo eleven-v4). Tom de quem conta algo para uma amiga: relaxada, um pouco animada, pausas curtas, nada de locutora.
 
 Roteiro (fala exatamente isto):
-"Dez da noite e chega: 'tem horário amanhã?' Sabe como é, né? Você tá cansada, já atendeu o dia todo. Agora eu mando o meu link de agendamento. A cliente escolhe o serviço, o dia e o horário livre, e o pedido cai direto no app. Eu só aceito. Quer conhecer? Comenta QUERO que eu te mando."
+"Eu perdia cliente porque demorava pra responder. Sabe como é, né? Você tá cansada, já atendeu o dia todo. Agora eu mando o meu link de agendamento. A cliente escolhe o serviço, o dia e o horário livre, e o pedido cai direto no app. Eu só aceito. Quer conhecer? Comenta QUERO que eu te mando."
 
-Texto na tela nos 2 primeiros segundos: "22h: TEM HORÁRIO AMANHÃ? 😩". No final: "Comenta QUERO 👇".
+Texto na tela nos 2 primeiros segundos: "EU PERDIA CLIENTE POR ISSO 😩". No final: "Comenta QUERO 👇".
 
 Movimento (lipsync): ela fala para a câmera, pequenos movimentos de cabeça, pisca, leve tremida de celular na mão, rosto idêntico à referência, sem cortes no trecho dela. Corte para a tela real do link de agendamento do Meu Studio em Dia quando ela fala do link, e volta para ela no "Comenta QUERO".
 
-Legenda do post: "Cansou de responder horário às 10 da noite? 😮‍💨 Comenta QUERO que eu te mando o link pra conhecer o Meu Studio em Dia. #manicure #lashdesigner #agendadebeleza #studiodebeleza"
+Legenda do post: "Demorou pra responder, a cliente marcou com outra? 😮‍💨 Comenta QUERO que eu te mando o link pra conhecer o Meu Studio em Dia. #manicure #lashdesigner #agendadebeleza #studiodebeleza"
 
 Regras: ligar o rótulo de conteúdo gerado por IA; se for anúncio pago, marcar como publicidade; nada de números ou depoimentos inventados. Me mostre a prévia antes de publicar e me diga em qual conta vai sair (a automação do QUERO precisa estar ligada nessa conta). Se precisar usar crédito, me passe o custo antes de gerar. Se fizer o lipsync pelo Viral, me avise antes que a voz Alice não funciona lá.
 ```

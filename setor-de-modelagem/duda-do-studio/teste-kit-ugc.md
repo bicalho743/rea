@@ -30,7 +30,8 @@ pronta e **aviso no celular** antes de cada atendimento.
 > pedido cai direto no app. Eu só aceito. Quer conhecer? Comenta QUERO que eu te
 > mando.
 
-**Escolhido (09/12):** gancho 1 + "Comenta QUERO", com resposta automática por
+**Escolhido (09/12):** gancho 3 ("Eu perdia cliente porque demorava pra
+responder", trocado do 1 pelo Solano) + "Comenta QUERO", com resposta automática por
 DM no Instagram (Upload-Post, regra de comentário com a palavra "quero").
 
 - Palavras: ~50 com o gancho.
