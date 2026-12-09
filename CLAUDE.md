@@ -29,6 +29,7 @@ conta nem nada pessoal.
   escolhidos (prévias; originais no CDN do Kairogen, links na ficha).
 - `setor-de-modelagem/duda-do-studio/`: perfil de nicho do Meu Studio em Dia (ficha e imagens).
 - `setor-de-modelagem/frei-miguel/`: roteiros da semana 1 do Frei Miguel no TikTok e pedido para o OpenBot.
+- `setor-de-modelagem/plano-atendimento-crescimento.md`: plano do bot de comentário→DM próprio (API da Meta, Render) e dos agentes Atendimento, Crescimento e Saúde no OpenBot.
 - `setor-de-modelagem/ferramentas/`: scripts usados na análise do APK.
 - Para rodar o REA: `npm ci` e `npm run build:cached` (Node 22, ver `.nvmrc`).
 
