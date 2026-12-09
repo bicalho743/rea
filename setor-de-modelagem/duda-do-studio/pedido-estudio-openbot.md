@@ -20,7 +20,12 @@ Movimento (lipsync): ela fala para a câmera, pequenos movimentos de cabeça, pi
 
 Legenda do post: "Demorou pra responder, a cliente marcou com outra? 😮‍💨 Comenta QUERO que eu te mando o link pra conhecer o Meu Studio em Dia. #manicure #lashdesigner #agendadebeleza #studiodebeleza"
 
-Regras: ligar o rótulo de conteúdo gerado por IA; se for anúncio pago, marcar como publicidade; nada de números ou depoimentos inventados. Me mostre a prévia antes de publicar e me diga em qual conta vai sair (a automação do QUERO precisa estar ligada nessa conta). Se precisar usar crédito, me passe o custo antes de gerar. Se fizer o lipsync pelo Viral, me avise antes que a voz Alice não funciona lá.
+Onde publicar: no Instagram @belezaquelucra_pro (perfil "belezaquelucra" no Upload-Post), em DOIS formatos:
+1. Reels (9:16, com a legenda acima).
+2. Story (9:16, o mesmo vídeo, com os últimos 3 segundos com espaço livre embaixo para a figurinha "Comenta QUERO" ou de link).
+A automação do QUERO já está ligada nessa conta (responde por DM quem comentar no Reels ou responder o Story com "quero"); não crie outra.
+
+Regras: ligar o rótulo de conteúdo gerado por IA; se for anúncio pago, marcar como publicidade; nada de números ou depoimentos inventados. Me mostre a prévia antes de publicar. Se precisar usar crédito, me passe o custo antes de gerar. Se fizer o lipsync pelo Viral, me avise antes que a voz Alice não funciona lá.
 ```
 
 ## Fotos para outros vídeos da Duda
