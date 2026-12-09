@@ -69,7 +69,7 @@ referências: a base do studio (rosto) e a foto de praia base (biquíni e cenár
 
 - Foto: `imagens/perfil-duda-1080.jpg` (quadrada, 1080×1080, recorte da foto base, sorrindo).
 - Nome (campo "Nome", entra na busca): `Duda do Studio | agenda de quem atende`
-- Usuário: `@dudadostudio` (conferir se está livre)
+- Conta real: **@belezaquelucra_pro** (Upload-Post `belezaquelucra`); não usar @dudadostudio.
 - Categoria: Criador(a) de conteúdo
 - Bio (até 150 caracteres):
 

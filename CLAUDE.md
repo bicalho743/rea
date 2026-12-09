@@ -56,7 +56,9 @@ conta nem nada pessoal.
   `clara-organiza/pedido-estudio-openbot.md` (o plano B de lá não foi usado).
 
 **Em andamento (01/12)**
-- **Duda do Studio (@dudadostudio):** perfil de nicho para o Meu Studio em Dia.
+- **Duda do Studio:** perfil de nicho do Meu Studio em Dia. **A conta dela é o
+  @belezaquelucra_pro** (Upload-Post: `belezaquelucra`), que posta UGC em primeira
+  pessoa desde 04/12. Não existe @dudadostudio.
   Rosto escolhido (rascunho B, recriado no Nano Banana 2) e voz **Alice**
   (Kairogen `xMGbstDe7gGBMg3DqxOc`). Bíblia de 5 imagens completa (gasto: 21
   créditos). Próximo: colar `duda-do-studio/pedido-estudio-openbot.md` no OpenBot
