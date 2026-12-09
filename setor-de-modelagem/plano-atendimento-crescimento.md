@@ -74,6 +74,25 @@ OpenBot (Diretor Geral)
 - **Substitui o ManyChat e as regras de DM do Upload-Post** quando estiver testado
   (desligar as antigas para não mandar DM em dobro).
 
+### 1b. TikTok (sem bot próprio: pelo Upload-Post)
+
+O TikTok não permite DM automática para quem comenta, nem conferir se a pessoa
+segue. O que dá:
+
+- **Resposta pública automática por vídeo** (Upload-Post `start_autodm` com
+  `platform: tiktok`): responde em segundos quem comentar a palavra, alternando até
+  5 textos ("Te respondi! O link tá na bio 💅", "Link na bio, corre lá 👀", ...).
+  Link em comentário do TikTok **não é clicável**: sempre apontar para a bio.
+- Vale **por vídeo** e para **15 dias**; o agente Atendimento liga um monitor para
+  cada vídeo com "Comenta PALAVRA" (com o ok do dono) e anota na aba "Automações".
+- **Link na bio** obrigatório em cada conta (conferir se o tipo de conta permite).
+- **Respostas automáticas nativas de DM** do TikTok (conta comercial: mensagem de
+  boas-vindas e respostas por palavra) configuradas à mão no app, conta por conta;
+  a chamada vira "Comenta QUERO ou me manda QUERO no direct".
+- Contas com TikTok no Upload-Post (09/12): PlannerOrganiza, Tamaracavalcante,
+  Meustudioemdia, enxovalemdia, @vidaemmetodo01 (MultiplicaMente), FreiMiguelLucero.
+  Perfis só de TikTok ainda sem conta ligada: enxovalsemexagero1, quartinhodobebe_ideias.
+
 ### 2. Agente CRESCIMENTO (OpenBot)
 
 Todo dia às 8h: por conta, seguidores (e variação), alcance, visualizações, posts
@@ -126,7 +145,7 @@ recomendação de pauta para o Estúdio.
 ```
 Crie três agentes novos no setor de Marketing, seguindo as regras de CANDEIA-TEC-COMO-FUNCIONA.txt:
 
-1. ATENDIMENTO: cuida das automações de comentário e DM do Instagram de todas as contas próprias. Lê e edita a aba "Automações" da Planilha do time (conta, palavra-chave, 3 respostas públicas, texto da DM, link, UTM, ligado/desligado). Nunca liga uma automação nova nem muda um texto sem o "sim" do dono: mostra a prévia antes. Toda vez que o Estúdio publicar um vídeo com "Comenta PALAVRA", confere se a automação dessa palavra está ligada na conta certa. Nunca manda DM para quem não interagiu, nunca comenta em perfis de outras pessoas.
+1. ATENDIMENTO: cuida das automações de comentário e DM do Instagram de todas as contas próprias. Lê e edita a aba "Automações" da Planilha do time (conta, palavra-chave, 3 respostas públicas, texto da DM, link, UTM, ligado/desligado). Nunca liga uma automação nova nem muda um texto sem o "sim" do dono: mostra a prévia antes. Toda vez que o Estúdio publicar um vídeo com "Comenta PALAVRA", confere se a automação dessa palavra está ligada na conta certa. Nunca manda DM para quem não interagiu, nunca comenta em perfis de outras pessoas. No TikTok (não existe DM automática): para cada vídeo com "Comenta PALAVRA", liga pelo Upload-Post a resposta pública automática daquele vídeo (start_autodm, platform tiktok, até 5 textos alternados apontando para o link na bio), com o ok do dono, e anota na planilha; o monitor dura 15 dias.
 
 2. CRESCIMENTO: todo dia às 8h lê os números de cada conta (Upload-Post e insights do Instagram) e grava na aba "Crescimento": seguidores, variação, alcance, visualizações, posts, comentários com palavra-chave, DMs enviadas, cliques. Toda segunda manda ao dono um resumo com os 3 melhores e 3 piores posts e uma sugestão de pauta para o Estúdio. Só leitura.
 
