@@ -5,7 +5,7 @@
 - Modelo: Nano Banana 2 com a foto base da Duda como referência, 9:16, 4 créditos.
 - Prompt (adaptado do kit): selfie de braço esticado, moletom cinza, sentada na
   cama à noite, luz de janela, enquadramento imperfeito, pele real, "não estúdio".
-- Resultado: ver o link na conversa / na ficha.
+- Resultado: https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/d06b0ca9-ebbb-4b61-9ced-c339fd02d09a.png
 
 ## Roteiro de 20 s (até 55 palavras)
 

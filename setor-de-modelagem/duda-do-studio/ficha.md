@@ -28,6 +28,7 @@ Perfil de nicho (não é o principal) para o **Meu Studio em Dia**.
 | Corpo inteiro (jeans e tênis branco) | https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/f2e95f5c-e8cb-45b0-a8eb-47e99f808dbc.png |
 | Em ação, olhando a agenda no celular | https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/b311ae02-42df-471b-beb6-2f4f1be55469.png |
 | Praia, biquíni coral, mostrando as unhas (Seedream 4.5) | https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/bcb3e12d-4af9-4aa4-bdcb-0fa34899c3ae.jpg |
+| Selfie cândida no quarto, moletom (teste do kit UGC) | https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/d06b0ca9-ebbb-4b61-9ced-c339fd02d09a.png |
 | Rascunho B (Z-Image, origem do rosto) | https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/2aa44c72-93ce-4ac4-b067-5b7898539232.png |
 
 ## Praia (Seedream 4.5) — 01/12/2026
@@ -61,7 +62,8 @@ referências: a base do studio (rosto) e a foto de praia base (biquíni e cenár
 - Praia de biquíni (Seedream 4.5): 3 créditos
 - Bíblia de praia, 4 ângulos (Seedream 4.5): 12 créditos
 - Corpo inteiro de costas na praia (Seedream 4.5): 3 créditos
-- **Total: 39 créditos (≈ R$ 6,80)**
+- Selfie cândida (Nano Banana 2): 4 créditos
+- **Total: 43 créditos (≈ R$ 7,50)**
 
 ## Perfil do Instagram
 
