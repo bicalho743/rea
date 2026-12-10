@@ -59,7 +59,13 @@ conta nem nada pessoal.
 **Em andamento (01/12)**
 - **Duda do Studio:** perfil de nicho do Meu Studio em Dia. **A conta dela é o
   @belezaquelucra_pro** (Upload-Post: `belezaquelucra`), que posta UGC em primeira
-  pessoa desde 04/12. Não existe @dudadostudio.
+  pessoa desde 04/12. Em 09/12 a conta já aparece como **@duda_do_studio** nos
+  links de story (o Upload-Post ainda mostra o @ antigo).
+  **Publicado em 09/12 às 20:50 (Brasília):** Reels de 19 s "Comenta QUERO"
+  (https://www.instagram.com/reel/DgvzJFDNdWH/) e o mesmo vídeo no Story.
+  Automação "quero" recriada no Upload-Post às 20:48 por outra sessão/OpenBot
+  (`rule_ec4ebbec39c042f99ae271a3`, só DM, sem resposta pública); até 10/12 de
+  manhã, 0 disparos.
   Rosto escolhido (rascunho B, recriado no Nano Banana 2) e voz **Alice**
   (Kairogen `xMGbstDe7gGBMg3DqxOc`). Bíblia de 5 imagens completa (gasto: 21
   créditos). Próximo: colar `duda-do-studio/pedido-estudio-openbot.md` no OpenBot
