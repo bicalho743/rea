@@ -1,0 +1,54 @@
+# Quadrinho "Planilha" (perfil do Frei Miguel, orgânico) — rascunho 12/12/2026
+
+Carrossel de 8 quadros, 4:5 (1080×1350), estilo HQ digital (contorno grosso,
+cores quentes, casa brasileira simples, personagens comuns). **História original**
+(inspirada no formato de @freitomasdapaz, sem copiar personagens, cenas nem falas
+de @respiresucesso/@ousadiamental). **O Frei Miguel não aparece** e não fala da
+planilha: o perfil só publica.
+
+## Personagens (folha de referência antes dos quadros)
+
+- **Dona Neide**, ~50 anos, costureira, cabelo grisalho preso, óculos na ponta do
+  nariz, avental de costura com fita métrica no pescoço.
+- **Caio**, ~17 anos, filho, cabelo cacheado curto, camiseta da escola.
+
+## Quadros
+
+1. Cozinha, 23h, luz amarela. Dona Neide faz contas num caderno rasurado.
+   Caio: "MÃE, AINDA ACORDADA?" / Neide: "SÓ FECHANDO AS CONTAS, FILHO. VAI DORMIR."
+2. Close no caderno: "LUZ", "ALUGUEL", "FIADO DO MERCADO", números riscados.
+   Caio olhando de longe, preocupado.
+3. Quarto, Caio deitado olhando o teto: "ELA NUNCA ME DISSE QUE TAVA ASSIM…"
+4. Dia seguinte, intervalo da escola: Caio no celular montando uma planilha,
+   concentrado.
+5. Domingo, mesa da cozinha, os dois juntos, celular e caderno.
+   Caio: "MÃE, SE A GENTE ANOTA TUDO… OLHA AQUI." / Neide: "SOBROU?!"
+6. Meses depois: Neide coloca uma nota num pote escrito "RESERVA", sorrindo.
+7. Os dois abraçados na porta de casa, fim de tarde. Texto narrativo:
+   "ORGANIZAR O DINHEIRO TAMBÉM É UM JEITO DE CUIDAR DE QUEM A GENTE AMA."
+8. Cartão final, só texto, fundo liso:
+   "COMENTE PLANILHA E RECEBA NO DIRECT O DESAFIO DE CONTROLE FINANCEIRO."
+
+## Legenda (rascunho)
+
+> Tem gente que carrega as contas da casa sozinha, em silêncio, pra ninguém se
+> preocupar. Organizar o dinheiro não é sobre ficar rico: é sobre tirar esse peso
+> das costas de quem a gente ama e começar a sobrar um pouquinho no fim do mês.
+>
+> Comente PLANILHA que eu te mando no direct o Desafio de Controle Financeiro. 🙏
+>
+> #educaçãofinanceira #controlefinanceiro #família #organizaçãofinanceira
+
+## Regras
+
+- Rótulo de IA ligado no post.
+- Nada de promessa ("sair das dívidas em X dias", "ficar rico").
+- Automação "PLANILHA" no Instagram do Frei ligada **antes** de postar, com o link
+  da planilha (falta: qual é a planilha e o link).
+
+## Produção (Kairogen)
+
+- Modelo: GPT Image 2.5 (bom com texto em português) ou Nano Banana 2; folha de
+  personagens + 8 quadros com a folha como referência.
+- Teste primeiro o quadro 1 (≈ 4 créditos) para conferir os balões.
+- Total estimado: ≈ 30 a 36 créditos.
