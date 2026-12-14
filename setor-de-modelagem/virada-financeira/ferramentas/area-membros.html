@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--fundo:#071f14;--fundo2:#0d3322;--verde:#22c55e;--ouro:#f5b83d;--ouro2:#ffd57a;--creme:#fbf7ef;--suave:#a7c4b2}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#333;font-family:Inter,sans-serif;color:var(--creme)}
+.peca{position:relative;overflow:hidden;margin:20px;background:
+  radial-gradient(ellipse at 78% 18%,rgba(245,184,61,.22),transparent 55%),
+  radial-gradient(ellipse at 10% 100%,rgba(34,197,94,.18),transparent 55%),
+  linear-gradient(160deg,var(--fundo2),var(--fundo) 70%)}
+.peca:before{content:"";position:absolute;inset:0;background-image:
+  linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+  background-size:48px 48px;mask-image:linear-gradient(180deg,#000,transparent 75%)}
+.serif{font-family:Fraunces,Georgia,serif}
+.ouro{color:var(--ouro)}
+.logo{display:flex;align-items:center;gap:18px}
+.logo .marca{flex:none}
+.logo .nome{font-family:Fraunces,serif;font-weight:900;line-height:.92;letter-spacing:-.01em}
+.logo .nome span{color:var(--ouro);display:block}
+.logo small{display:block;font-family:Inter;font-weight:700;letter-spacing:.32em;color:var(--suave)}
+
+/* banner */
+#banner{width:1920px;height:600px;display:flex;align-items:center;padding:0 140px}
+#banner .esq{position:relative;z-index:2;width:900px}
+#banner h1{font-family:Inter;font-weight:800;font-size:46px;line-height:1.15;margin-top:42px;letter-spacing:-.01em}
+#banner h1 em{font-style:normal;color:var(--ouro)}
+#banner .selos{display:flex;gap:28px;margin-top:30px;color:var(--suave);font-weight:600;font-size:20px}
+#banner .selos b{color:var(--verde)}
+.tela{position:absolute;border-radius:18px;overflow:hidden;box-shadow:0 40px 90px rgba(0,0,0,.55),0 0 0 2px rgba(255,255,255,.08);background:#fff}
+.tela img{display:block;width:100%}
+.barra-tela{height:30px;background:#e8e2d6;display:flex;gap:8px;align-items:center;padding:0 14px}
+.barra-tela i{width:11px;height:11px;border-radius:50%;background:#c9bfae}
+#banner .tela{right:120px;top:78px;width:720px;transform:perspective(1600px) rotateY(-14deg) rotateX(4deg)}
+.moeda{position:absolute;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe7a8,#f5b83d 45%,#b7791f);box-shadow:0 18px 40px rgba(0,0,0,.45),inset 0 -6px 0 rgba(0,0,0,.15);display:grid;place-items:center;font-family:Fraunces;font-weight:900;color:#8a5a12}
+
+/* banner celular */
+#mobile{width:720px;height:960px;padding:80px 60px;text-align:center}
+#mobile .logo{justify-content:center;flex-direction:column}
+#mobile h1{font-weight:800;font-size:44px;line-height:1.2;margin-top:44px;position:relative;z-index:2}
+#mobile h1 em{font-style:normal;color:var(--ouro)}
+#mobile .tela{left:90px;right:90px;bottom:-40px;transform:perspective(1200px) rotateX(14deg)}
+
+/* capas de módulo */
+.capa{width:1080px;height:1620px;padding:110px 90px;text-align:center;display:flex;flex-direction:column;align-items:center}
+.capa .num{font-weight:700;letter-spacing:.5em;color:var(--suave);font-size:30px;display:flex;align-items:center;gap:22px;position:relative;z-index:2}
+.capa .num:before,.capa .num:after{content:"";width:70px;height:2px;background:var(--ouro)}
+.capa .icone{width:290px;height:290px;border-radius:50%;margin:80px 0 70px;display:grid;place-items:center;position:relative;z-index:2;
+  background:radial-gradient(circle,rgba(245,184,61,.16),rgba(245,184,61,.03) 70%);box-shadow:0 0 0 3px var(--ouro),0 0 80px rgba(245,184,61,.35)}
+.capa .icone svg{width:150px;height:150px;stroke:var(--ouro2);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.capa h2{font-family:Fraunces,serif;font-weight:900;font-size:138px;line-height:.95;letter-spacing:-.02em;position:relative;z-index:2}
+.capa h2 small{display:block;font-family:Inter;font-weight:700;font-size:50px;letter-spacing:.02em;color:var(--creme);margin-bottom:16px}
+.capa h2 span{color:var(--ouro)}
+.capa p{margin-top:44px;font-size:34px;color:var(--suave);font-weight:600;line-height:1.4;position:relative;z-index:2}
+.capa .rodape{margin-top:auto;font-weight:700;letter-spacing:.28em;font-size:24px;color:var(--suave);position:relative;z-index:2}
+.capa .tela{left:110px;right:110px;bottom:200px;transform:perspective(1400px) rotateX(18deg);opacity:.96}
+.chip{display:inline-block;border:2px solid rgba(245,184,61,.6);color:var(--ouro2);border-radius:99px;padding:12px 26px;font-weight:700;font-size:28px;margin:8px}
+
+/* logo do cabeçalho */
+#cab{width:540px;height:144px;background:transparent;display:flex;align-items:center;padding:0 10px}
+#cab:before{display:none}
+</style></head><body>
+
+<template id="marca"><svg class="marca" viewBox="0 0 64 64" width="W" height="W">
+  <circle cx="32" cy="32" r="29" fill="none" stroke="#f5b83d" stroke-width="4"/>
+  <rect x="18" y="34" width="7" height="13" rx="2" fill="#22c55e"/>
+  <rect x="29" y="26" width="7" height="21" rx="2" fill="#22c55e"/>
+  <rect x="40" y="18" width="7" height="29" rx="2" fill="#f5b83d"/>
+</svg></template>
+
+<!-- BANNER DESKTOP -->
+<div class="peca" id="banner">
+  <div class="esq">
+    <div class="logo" data-marca="120"><div class="nome" style="font-size:104px">Dinheiro<span>em Ordem</span><small style="font-size:20px;margin-top:14px">VIDA EM MÉTODO</small></div></div>
+    <h1>Saiba para onde vai <em>cada real</em>.<br>E faça sobrar no fim do mês.</h1>
+    <div class="selos"><span><b>✔</b> 7 planilhas prontas</span><span><b>✔</b> Desafios para imprimir</span><span><b>✔</b> Passo a passo</span></div>
+  </div>
+  <div class="tela"><div class="barra-tela"><i></i><i></i><i></i></div><img src="mock-planilha.png"></div>
+  <div class="moeda" style="width:120px;height:120px;right:900px;bottom:40px;font-size:54px">R$</div>
+  <div class="moeda" style="width:78px;height:78px;right:70px;top:40px;font-size:34px">R$</div>
+</div>
+
+<!-- BANNER CELULAR -->
+<div class="peca" id="mobile">
+  <div class="logo" data-marca="110"><div class="nome" style="font-size:92px">Dinheiro<span>em Ordem</span><small style="font-size:18px;margin-top:14px">VIDA EM MÉTODO</small></div></div>
+  <h1>Saiba para onde vai <em>cada real</em>.</h1>
+  <div class="tela"><div class="barra-tela"><i></i><i></i><i></i></div><img src="mock-planilha.png"></div>
+</div>
+
+<!-- CAPAS -->
+<div class="peca capa" id="m1">
+  <div class="num">MÓDULO 1</div>
+  <div class="icone"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M10 8.5l5.5 3.5-5.5 3.5z" fill="#ffd57a"/></svg></div>
+  <h2><small>COMECE</small><span>AQUI</span></h2>
+  <p>Como abrir as planilhas<br>no celular e no computador</p>
+  <div style="margin-top:60px;position:relative;z-index:2"><span class="chip">Google Planilhas</span><span class="chip">Excel</span><span class="chip">Celular</span></div>
+  <div class="rodape">5 MINUTOS PARA COMEÇAR</div>
+</div>
+
+<div class="peca capa" id="m2">
+  <div class="num">MÓDULO 2</div>
+  <h2 style="margin-top:70px"><small>AS 7</small><span>PLANILHAS</span></h2>
+  <p>Você preenche o amarelo.<br>Ela calcula o resto.</p>
+  <div class="tela" style="top:640px;bottom:auto;height:720px"><div class="barra-tela"><i></i><i></i><i></i></div><img src="mock-planilha.png"></div>
+  <div class="rodape">ANOTE · ENXERGUE · DECIDA</div>
+</div>
+
+<div class="peca capa" id="m3">
+  <div class="num">MÓDULO 3</div>
+  <div class="icone"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><path d="M8 14l2.5 2.5L16 12"/></svg></div>
+  <h2><small>DESAFIOS</small><span>DE ECONOMIA</span></h2>
+  <p>Para imprimir e colar na geladeira</p>
+  <div style="margin-top:60px;position:relative;z-index:2"><span class="chip">30 dias</span><span class="chip">R$ 5 mil em 100 depósitos</span><span class="chip">R$ 10 mil em 200 depósitos</span></div>
+  <div class="rodape">RISQUE · GUARDE · COMEMORE</div>
+</div>
+
+<div class="peca capa" id="m4">
+  <div class="num">MÓDULO 4</div>
+  <div class="icone"><svg viewBox="0 0 24 24"><path d="M2 5c3-1.5 6.5-1.5 10 1 3.5-2.5 7-2.5 10-1v14c-3-1.5-6.5-1.5-10 1-3.5-2.5-7-2.5-10-1z"/><path d="M12 6v14"/></svg></div>
+  <h2><small>LEITURAS</small><span>RÁPIDAS</span></h2>
+  <p>E-books curtos, sem enrolação,<br>para mudar a relação com o dinheiro</p>
+  <div class="rodape">LEIA EM 15 MINUTOS</div>
+</div>
+
+<div class="peca capa" id="m5">
+  <div class="num">MÓDULO 5</div>
+  <div class="icone"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="13" rx="1.5"/><path d="M2 8h20v4H2zM12 8v13"/><path d="M12 8c-2-4-6-4-6-1.5S10 8 12 8zM12 8c2-4 6-4 6-1.5S14 8 12 8z"/></svg></div>
+  <h2><small>SEUS</small><span>BÔNUS</span></h2>
+  <p>Checklist de 7 dias<br>e guia para sair das dívidas</p>
+  <div class="rodape">PRESENTE PARA VOCÊ</div>
+</div>
+
+<!-- LOGO DO CABEÇALHO (fundo transparente) -->
+<div class="peca" id="cab"><div class="logo" data-marca="112"><div class="nome" style="font-size:52px;color:#fbf7ef">Dinheiro<span>em Ordem</span></div></div></div>
+
+<script>
+const t=document.getElementById('marca').innerHTML;
+document.querySelectorAll('[data-marca]').forEach(el=>{el.insertAdjacentHTML('afterbegin',t.replaceAll('"W"','"'+el.dataset.marca+'"'))});
+</script>
+</body></html>
