@@ -22,8 +22,10 @@ planilha: o perfil só publica.
    Usar esta imagem como referência (rosto da Neide e do Caio, cozinha) nos
    quadros seguintes.
 2. Close no caderno: "LUZ", "ALUGUEL", "FIADO DO MERCADO", números riscados.
-   Caio olhando de longe, preocupado.
+   Legenda: "ERA A TERCEIRA NOITE QUE ELA FAZIA AS MESMAS CONTAS."
+   **Gerado:** https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/7104ecf4-f23c-4852-8e38-30856737372c.png
 3. Quarto, Caio deitado olhando o teto: "ELA NUNCA ME DISSE QUE TAVA ASSIM…"
+   **Gerado:** https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/ad8c54ed-390f-466a-8efb-3c85406ba168.png
 4. Dia seguinte, intervalo da escola: Caio no celular montando uma planilha,
    concentrado.
 5. Domingo, mesa da cozinha, os dois juntos, celular e caderno.
@@ -31,7 +33,7 @@ planilha: o perfil só publica.
 6. Meses depois: Neide coloca uma nota num pote escrito "RESERVA", sorrindo.
 7. Os dois abraçados na porta de casa, fim de tarde. Texto narrativo:
    "ORGANIZAR O DINHEIRO TAMBÉM É UM JEITO DE CUIDAR DE QUEM A GENTE AMA."
-8. Cartão final, só texto, fundo liso:
+8. Cartão final, só texto (feito localmente, grátis: `quadrinho/08-final.png`):
    "COMENTE PLANILHA E RECEBA NO DIRECT O DESAFIO DE CONTROLE FINANCEIRO."
 
 ## Legenda (rascunho)
