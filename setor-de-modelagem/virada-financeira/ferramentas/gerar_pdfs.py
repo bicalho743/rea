@@ -51,8 +51,9 @@ body{font-size:10.6pt;line-height:1.62}
 .capa .tempo{margin-top:auto;display:inline-flex;align-self:flex-start;border:1px solid rgba(245,184,61,.7);color:var(--ouro2);
   border-radius:99px;padding:2mm 4.5mm;font-weight:700;font-size:8.5pt}
 .capa .rodape{margin-top:6mm;font-size:7.5pt;color:#9fbcab;letter-spacing:.12em}
-.cap{page-break-before:always}
-.cap:first-of-type{page-break-before:auto}
+.cap{margin-top:9mm}
+.cap:first-of-type{margin-top:0}
+.junto{break-inside:avoid;page-break-inside:avoid}
 .cap .rot{font-weight:800;font-size:7.5pt;letter-spacing:.3em;color:var(--ouro)}
 h1.t{font-family:Fraunces,serif;font-weight:900;font-size:21pt;line-height:1.12;color:var(--verde);margin:2mm 0 5mm;
   padding-bottom:3mm;border-bottom:2.5px solid var(--ouro2)}
@@ -101,10 +102,13 @@ def ebook(md_path, numero, rotulo):
         titulo, txt = partes[i].strip(), partes[i + 1]
         corpo_html = markdown.markdown(txt, extensions=["tables", "sane_lists"])
         corpo_html = corpo_html.replace("<li>☐CHK ", '<li class="check">')
-        rot = "" if titulo.lower().startswith("antes de") else f'<div class="rot">CAPÍTULO {n + 1}</div>'
+        rot = "" if (titulo.lower().startswith(("antes de", "dia ")) or titulo[:1].isdigit()) else f'<div class="rot">CAPÍTULO {n + 1}</div>'
         if rot:
             n += 1
-        caps.append(f'<section class="cap">{rot}<h1 class="t">{html.escape(titulo)}</h1>{corpo_html}</section>')
+        m1 = re.match(r"\s*(<(\w+)[^>]*>.*?</\2>)", corpo_html, re.S)
+        primeiro, resto = (m1.group(1), corpo_html[m1.end():]) if m1 else ("", corpo_html)
+        caps.append(f'<section class="cap"><div class="junto">{rot}<h1 class="t">{html.escape(titulo)}</h1>'
+                    f'{primeiro}</div>{resto}</section>')
     t = html.escape(meta.get("titulo", md_path.stem))
     capa = f"""<div class="capa">
   <div class="topo">{MARCA.format(w=26)}<span>DINHEIRO <b>EM ORDEM</b></span></div>
