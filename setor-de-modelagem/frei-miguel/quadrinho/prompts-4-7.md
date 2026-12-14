@@ -1,0 +1,15 @@
+# Prompts dos quadros 4 a 7 (GPT Image 2.5 Flare, 4:5, 1k, medium, 5 créditos cada)
+
+Referência em todos: https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/9df21b8d-e28a-4836-b15a-857f830dd07f.png
+
+## 4
+Same comic style, same art and same boy CAIO as in the reference image (same face, short curly dark hair, same school T-shirt). Single panel, vertical 4:5, thick black outlines, warm saturated colors, cel shading. Scene: daytime, school courtyard during break, other students blurred in the background. Caio sits alone on a bench, focused, building a simple budget spreadsheet on his phone (green spreadsheet grid visible on the screen, no readable text on the screen). One rectangular yellow caption box at the top with bold black uppercase text, perfectly spelled in Brazilian Portuguese with correct accents: "NO DIA SEGUINTE, ELE PASSOU O INTERVALO INTEIRO NO CELULAR." No other text, no logos, no watermark, no signature.
+
+## 5
+Same comic style, same art and same characters as in the reference image: DONA NEIDE (about 50, grey hair in a bun, reading glasses, light-brown skin, floral blouse, yellow tape measure around her neck) and her son CAIO (about 17, short curly dark hair). Single panel, vertical 4:5, thick black outlines, warm saturated colors, cel shading. Scene: Sunday morning, same humble kitchen, bright daylight. Both sitting together at the wooden table: Caio shows his phone with a spreadsheet, the old notebook open next to it. Neide looks at the phone, surprised and hopeful, hand on her chest. Two large white speech balloons with bold black uppercase hand-lettered text, perfectly spelled in Brazilian Portuguese with correct accents: Caio: "MÃE, SE A GENTE ANOTA TUDO… OLHA AQUI." Neide: "SOBROU?!" No other text, no logos, no watermark, no signature.
+
+## 6
+Same comic style, same art and same DONA NEIDE as in the reference image (same face, grey hair in a bun, reading glasses, floral blouse, tape measure). Single panel, vertical 4:5, thick black outlines, warm saturated colors, cel shading. Scene: same kitchen, afternoon light. Neide, smiling with relief and small tears of joy, puts a folded banknote into a glass jar with a handwritten paper label "RESERVA". The sewing machine with colorful fabric behind her. One rectangular yellow caption box at the top with bold black uppercase text, perfectly spelled in Brazilian Portuguese: "ALGUNS MESES DEPOIS…" No other text except the jar label "RESERVA", no logos, no watermark, no signature.
+
+## 7
+Same comic style, same art and same characters as in the reference image: DONA NEIDE and her son CAIO. Single panel, vertical 4:5, thick black outlines, warm saturated colors, cel shading. Scene: sunset at the front door of their simple house, warm golden light, a small potted plant. Mother and son hugging, both smiling with eyes closed. One wide rectangular caption box at the bottom, cream background, bold black uppercase text, perfectly spelled in Brazilian Portuguese with correct accents: "ORGANIZAR O DINHEIRO TAMBÉM É UM JEITO DE CUIDAR DE QUEM A GENTE AMA." No other text, no logos, no watermark, no signature.
