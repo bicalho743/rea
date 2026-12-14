@@ -82,7 +82,8 @@ conta nem nada pessoal.
   Fonte em `setor-de-modelagem/virada-financeira/` (`ferramentas/gerar_planilhas.py`,
   `gerar_pdfs.py` + `imprimir.cjs`, textos em `ebooks/textos/`); arquivos prontos ficam fora
   do git (`planilhas/`, `entrega/`). Artes da área de membros em `area-membros/`.
-  Página de vendas em `virada-financeira/site/dinheiro-em-ordem/` (nome novo, falta o link do checkout).
+  Página de vendas em `virada-financeira/site/dinheiro-em-ordem/` (nome novo; preço "De R$ 197,00 por R$ 29,90" mantido a pedido em 14/12; falta o link do checkout).
+  Aplicativo próprio de controle mensal: deixado para depois (14/12).
   Quadrinho "Planilha" do Frei Miguel: 8 quadros prontos em `frei-miguel/quadrinho/`.
 
 **Modelos de imagem (01/12)**
