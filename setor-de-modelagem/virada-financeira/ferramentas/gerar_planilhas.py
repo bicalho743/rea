@@ -195,7 +195,7 @@ def progresso_texto(cel_pct):
 def controle_mensal(pasta):
     wb = Workbook()
     cats = ["Moradia", "Contas da casa", "Mercado", "Transporte", "Saúde", "Educação",
-            "Cartão de crédito", "Dívidas", "Lazer", "Filhos", "Pets", "Outros"]
+            "Alimentação fora", "Assinaturas", "Cartão de crédito", "Dívidas", "Lazer", "Filhos", "Pets", "Outros"]
 
     # Lançamentos
     lan = wb.active
@@ -328,7 +328,7 @@ def gastos_casa(pasta):
     ws.title = "Gastos da casa"
     itens = ["Aluguel / prestação", "Condomínio", "Luz", "Água", "Gás", "Internet", "Celular",
              "Mercado", "Feira / açougue / padaria", "Farmácia", "Produtos de limpeza",
-             "Escola / material", "Pets", "Manutenção / consertos", "Outros"]
+             "Escola / material", "Diarista / ajuda em casa", "Pets", "Manutenção / consertos", "Outros"]
     n = base(ws, [26] + [11] * 12 + [12, 12])
     r = topo(ws, n, "Gastos da Casa",
              "Descubra quanto a sua casa custa de verdade, item por item.",
@@ -448,53 +448,83 @@ def cartao_credito(pasta):
     from datetime import date
     wb = Workbook()
     ws = wb.active
-    ws.title = "Meu cartão"
-    n = base(ws, [12, 26, 13, 10, 12] + [11] * 12)
+    ws.title = "Meus cartões"
+    n = base(ws, [13, 24, 16, 13, 9, 12, 13] + [11] * 12)
     r = topo(ws, n, "Controle do Cartão de Crédito",
-             "Saiba hoje quanto vem nas próximas faturas, antes do susto.",
-             ["Em cima, anote o limite do cartão e o mês da próxima fatura.",
-              "Cada compra: data, o que foi, valor TOTAL e em quantas vezes. O mês da 1ª parcela.",
-              "A tabela à direita mostra quanto cai em cada fatura. Olhe sempre a próxima."])
-    rotulo(ws, r, 1, "LIMITE:", VERDE, 11)
-    entrada(ws, r, 2, 3000, REAL)
-    rotulo(ws, r, 3, "PRÓXIMA FATURA:", VERDE, 11)
-    ws.merge_cells(start_row=r, start_column=3, end_row=r, end_column=4)
-    entrada(ws, r, 5, date(2027, 1, 1), "MMM/YY")
-    lim, prox = f"$B${r}", f"$E${r}"
+             "Todos os seus cartões num lugar só. Saiba hoje quanto vem nas próximas faturas.",
+             ["Na primeira tabela, escreva o nome de cada cartão, o limite e os dias de fechamento e vencimento.",
+              "Cada compra: data, o que foi, em qual cartão, valor TOTAL, em quantas vezes e o mês da 1ª parcela.",
+              "A planilha mostra quanto cai em cada fatura e quanto limite sobra em cada cartão."])
+    rotulo(ws, r, 1, "MÊS DA PRÓXIMA FATURA:", VERDE, 11)
+    ws.merge_cells(start_row=r, start_column=1, end_row=r, end_column=2)
+    entrada(ws, r, 3, date(2027, 1, 1), "MMM/YY")
+    prox = f"$C${r}"
     top = r + 2
     r = top + 3
-    heads = ["Data", "O que comprei", "Valor total", "Vezes", "1ª parcela em"] + [f"F{i+1}" for i in range(12)]
-    ex = [(date(2026, 12, 10), "Geladeira", 2400, 10, date(2027, 1, 1)),
-          (date(2026, 12, 20), "Presentes de Natal", 450, 3, date(2027, 1, 1)),
-          (date(2027, 1, 3), "Farmácia", 80, 1, date(2027, 2, 1))]
-    tipos = [("in", None, DATA), ("in",), ("in", None, REAL), ("in", None, "0"), ("in", None, "MMM/YY")]
-    for j in range(12):
-        col = L(6 + j)
-        tipos.append(("auto", (lambda j: lambda x: (
-            f'=IF(OR(C{x}="",D{x}="",E{x}=""),"",IF(AND((YEAR({L(6+j)}${r})-YEAR(E{x}))*12+MONTH({L(6+j)}${r})-MONTH(E{x})>=0,'
-            f'(YEAR({L(6+j)}${r})-YEAR(E{x}))*12+MONTH({L(6+j)}${r})-MONTH(E{x})<D{x}),C{x}/D{x},""))'))(j), REAL))
-    ini, fim = tabela(ws, r, heads, 120, tipos, [e + (None,) * 12 for e in ex])
-    for j in range(12):
-        c = ws.cell(r, 6 + j, f"=EDATE({prox},{j})")
+    # tabela de cartões
+    ncart = 5
+    heads_c = ["Cartão", "Limite", "Fecha dia", "Vence dia", "Próxima fatura", "Já usado", "Livre", "% usado"]
+    cr0 = r + 1
+    rc = r + ncart + 4  # linha de cabeçalho das compras
+    ci, cf = rc + 1, rc + 150
+    cart_ex = [("Cartão do banco", 2500, 3, 10), ("Cartão da loja", 800, 20, 27)]
+    tipos_c = [("in",), ("in", None, REAL), ("in", None, "0"), ("in", None, "0"),
+               ("auto", lambda x: f'=IF(A{x}="","",SUMIF($C${ci}:$C${cf},A{x},$H${ci}:$H${cf}))', REAL),
+               ("auto", lambda x: f'=IF(A{x}="","",SUMIF($C${ci}:$C${cf},A{x},$G${ci}:$G${cf}))', REAL),
+               ("auto", lambda x: f'=IF(OR(A{x}="",B{x}=""),"",B{x}-F{x})', REAL),
+               ("auto", lambda x: f'=IF(OR(A{x}="",B{x}="",B{x}=0),"",F{x}/B{x})', PCT)]
+    a, b = tabela(ws, r, heads_c, ncart, tipos_c, [c + (None,) * 4 for c in cart_ex])
+    tl = b + 1
+    ws.cell(tl, 1, "TODOS").font = Font(bold=True, color=BRANCO)
+    for col in range(1, 9):
+        ws.cell(tl, col).fill = fill(VERDE)
+    for col, f in ((2, f"=SUM(B{a}:B{b})"), (5, f"=SUM(E{a}:E{b})"), (6, f"=SUM(F{a}:F{b})"),
+                   (7, f"=SUM(G{a}:G{b})"), (8, f"=IFERROR(F{tl}/B{tl},0)")):
+        c = ws.cell(tl, col, f)
+        c.number_format = PCT if col == 8 else REAL
+        c.font = Font(bold=True, color=BRANCO)
+    ws.conditional_formatting.add(f"H{a}:H{b}", CellIsRule(operator="greaterThan", formula=["0.7"],
+                                  font=Font(color="B91C1C", bold=True)))
+    # compras
+    heads = ["Data", "O que comprei", "Cartão", "Valor total", "Vezes", "1ª parcela em", "Falta pagar"] + \
+            [f"F{k+1}" for k in range(12)]
+    ex = [(date(2026, 12, 10), "Geladeira", "Cartão do banco", 2400, 10, date(2027, 1, 1)),
+          (date(2026, 12, 20), "Presentes de Natal", "Cartão da loja", 450, 3, date(2027, 1, 1)),
+          (date(2027, 1, 3), "Farmácia", "Cartão do banco", 80, 1, date(2027, 2, 1))]
+    tipos = [("in", None, DATA), ("in",), ("in",), ("in", None, REAL), ("in", None, "0"), ("in", None, "MMM/YY"),
+             ("auto", lambda x: f'=IF(D{x}="","",SUM(H{x}:S{x}))', REAL)]
+    for k in range(12):
+        m = f"{L(8 + k)}${rc}"
+        tipos.append(("auto", (lambda m: lambda x: (
+            f'=IF(OR(D{x}="",E{x}="",F{x}=""),"",IF(AND((YEAR({m})-YEAR(F{x}))*12+MONTH({m})-MONTH(F{x})>=0,'
+            f'(YEAR({m})-YEAR(F{x}))*12+MONTH({m})-MONTH(F{x})<E{x}),D{x}/E{x},""))'))(m), REAL))
+    rotulo(ws, rc - 1, 1, "MINHAS COMPRAS NO CARTÃO", VERDE, 11)
+    ini, fim = tabela(ws, rc, heads, 150, tipos, [e + (None,) * 13 for e in ex])
+    assert (ini, fim) == (ci, cf)
+    dv = DataValidation(type="list", formula1=f"=$A${a}:$A${b}", allow_blank=True, showErrorMessage=False)
+    ws.add_data_validation(dv)
+    dv.add(f"C{ini}:C{fim}")
+    for k in range(12):
+        c = ws.cell(rc, 8 + k, f"=EDATE({prox},{k})")
         c.number_format = "MMM/YY"
     tr = fim + 1
-    ws.cell(tr, 5, "FATURA →").font = Font(bold=True, color=BRANCO)
-    for col in range(1, 18):
+    ws.cell(tr, 6, "FATURA →").font = Font(bold=True, color=BRANCO)
+    for col in range(1, 20):
         ws.cell(tr, col).fill = fill(VERDE)
-        if col >= 6:
+        if col >= 7:
             c = ws.cell(tr, col, f"=SUM({L(col)}{ini}:{L(col)}{fim})")
             c.number_format = REAL
             c.font = Font(bold=True, color=BRANCO)
-    cartao(ws, top, 1, "Próxima fatura", f"=F{tr}", REAL, 2)
-    cartao(ws, top, 3, "Limite já usado", f"=SUM(F{tr}:Q{tr})", REAL, 2)
-    cartao(ws, top, 5, "Ainda livre", f"={lim}-C{top+1}", REAL, 2)
-    cartao(ws, top, 7, "% do limite", f"=IFERROR(C{top+1}/{lim},0)", PCT, 2)
+    cartao(ws, top, 1, "Próxima fatura (todos)", f"=E{tl}", REAL, 2)
+    cartao(ws, top, 3, "Limite já usado", f"=F{tl}", REAL, 2)
+    cartao(ws, top, 5, "Ainda livre", f"=G{tl}", REAL, 2)
+    cartao(ws, top, 7, "% do limite", f"=H{tl}", PCT, 2)
     ws.conditional_formatting.add(f"G{top+1}", CellIsRule(operator="greaterThan", formula=["0.7"],
                                   font=Font(color="B91C1C", bold=True, size=16)))
-    ws.merge_cells(start_row=top - 1, start_column=9, end_row=top - 1, end_column=17)
+    ws.merge_cells(start_row=top + 1, start_column=9, end_row=top + 1, end_column=19)
     ws.cell(top + 1, 9, f'=IF(G{top+1}>0.7,"⚠ Mais de 70% do limite comprometido. Segure as compras.",'
                         f'"✔ Limite sob controle.")').font = Font(bold=True, color=OURO, size=11)
-    ws.freeze_panes = ws.cell(ini, 3)
+    ws.freeze_panes = None
     wb.save(pasta / "04-Cartao-de-Credito.xlsx")
 
 
@@ -573,7 +603,8 @@ def reserva(pasta):
     custo, meses = f"$C${r}", f"$E${r}"
     top = r + 2
     r = top + 5
-    onde = ["Conta que rende 100% do CDI", "Tesouro Selic", "CDB com liquidez diária", "Poupança", "Outro"]
+    onde = ["Conta que rende 100% do CDI", "Tesouro Selic", "CDB com liquidez diária", "Poupança",
+            "Tesouro IPCA+", "LCI / LCA", "Fundos imobiliários", "Ações", "ETFs", "Criptomoedas", "Outro"]
     ini, fim = tabela(ws, r, ["Data", "Onde guardei", "Valor guardado", "Valor hoje", "Rendeu", "Rendeu %"], 150,
                       [("in", None, DATA), ("in",), ("in", None, REAL), ("in", None, REAL),
                        ("auto", lambda x: f'=IF(OR(C{x}="",D{x}=""),"",D{x}-C{x})', REAL),

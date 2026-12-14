@@ -102,6 +102,8 @@ def ebook(md_path, numero, rotulo):
         titulo, txt = partes[i].strip(), partes[i + 1]
         corpo_html = markdown.markdown(txt, extensions=["tables", "sane_lists"])
         corpo_html = corpo_html.replace("<li>☐CHK ", '<li class="check">')
+        corpo_html = re.sub(r"(<h[23]>.*?</h[23]>\s*<(p|ul|ol)>.*?</\2>)", r'<div class="junto">\1</div>',
+                            corpo_html, flags=re.S)
         rot = "" if (titulo.lower().startswith(("antes de", "dia ")) or titulo[:1].isdigit()) else f'<div class="rot">CAPÍTULO {n + 1}</div>'
         if rot:
             n += 1
@@ -226,6 +228,8 @@ def pagina_a4(corpo, titulo):
 
 
 EBOOKS = [
+    ("00-comece-aqui.md", "COMECE AQUI"),
+    ("guia-desafio-30-dias.md", "DESAFIO 30 DIAS"),
     ("01-mentalidade.md", "E-BOOK 1"),
     ("02-habitos-de-patrimonio.md", "E-BOOK 2"),
     ("03-vender-sem-vergonha.md", "E-BOOK 3"),
@@ -279,6 +283,10 @@ CSS_PLANNER = """
 .hab td,.hab th{border:1px solid #ddd2b8;height:7mm;text-align:center}
 .hab th{background:var(--verde);color:#fff;font-weight:700}
 .hab td:first-child{text-align:left;padding-left:2mm;width:42%}
+.h30{table-layout:fixed}
+.h30 td,.h30 th{height:13mm;font-size:6.5pt;padding:0}
+.h30 th{height:7mm}
+.h30 td:first-child,.h30 th:first-child{width:28%;font-size:7.5pt}
 .nota{font-size:8.5pt;color:var(--cinza);line-height:1.45}
 .big-num{font-family:Fraunces,serif;font-weight:900;color:var(--ouro);font-size:40pt;line-height:1}
 """
@@ -365,7 +373,22 @@ na mesma folha. Imprima quantas vezes quiser.</p>
 <h2>DE 0 A 10, COMO ME SINTO COM O MEU DINHEIRO?</h2>
 <div style="display:flex;gap:2mm">{''.join(f'<div class="caixa" style="flex:1;text-align:center;padding:2mm 0;font-weight:800;color:var(--verde)">{i}</div>' for i in range(11))}</div>
 <div style="margin-top:auto"></div>{pe}</div>"""
-    corpo = capa + metas + mes + semana + dinheiro + revisao
+    hab30 = ["Anotei todos os gastos", "Não comprei por impulso", "Guardei algum valor", "Bebi água",
+             "Me movimentei 20 min", "Dormi antes das 23h", "Li 10 minutos"]
+    cab_d = "".join(f"<th>{d}</th>" for d in range(1, 31))
+    lin30 = "".join(f'<tr><td>{h}</td>' + '<td></td>' * 30 + '</tr>' for h in hab30)
+    lin30 += ('<tr><td></td>' + '<td></td>' * 30 + '</tr>') * 3
+    trinta = f"""<div class="folha pl">{cab_a4()}
+<h1>30 dias de <span>hábitos</span></h1>
+<p class="inst">Escolha os hábitos (pode trocar os da lista nas linhas em branco). Fez no dia? <b>Pinte o quadradinho.</b>
+Não precisa fazer tudo todo dia: o objetivo é ver a corrente crescer.</p>
+<table class="hab h30"><tr><th>Hábito</th>{cab_d}</tr>{lin30}</table>
+<div class="g2" style="margin-top:4mm">
+ <div><h2>O HÁBITO MAIS FÁCIL FOI…</h2><div class="caixa">{_linhas(2)}</div></div>
+ <div><h2>O MAIS DIFÍCIL FOI…</h2><div class="caixa">{_linhas(2)}</div></div>
+</div>
+<div style="margin-top:auto"></div>{pe}</div>"""
+    corpo = capa + metas + mes + semana + dinheiro + trinta + revisao
     return f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Planner Semana em Ordem</title>{FONTES}
 <style>{CSS_A4}{CSS_PLANNER}</style></head><body>{corpo}</body></html>"""
 
