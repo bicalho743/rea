@@ -12,6 +12,8 @@ As ideias deste material foram escolhidas porque dá para começar com o que voc
 
 Leia todas e marque as duas que mais combinam com você. Não tente fazer as dez. Uma bem feita vale mais que cinco pela metade.
 
+Antes de escolher, pense em três coisas. Quanto tempo livre você tem de verdade na semana, sem tirar das horas de sono. O que as pessoas já pedem a sua ajuda para fazer. E quanto dinheiro você pode gastar para começar, que de preferência deve ser zero ou quase zero.
+
 E um combinado: o dinheiro que entrar vai para o papel. Anote na planilha **Controle Financeiro Mensal**, numa linha só para renda extra. Assim você enxerga se está valendo a pena.
 
 # 1. Vender o que você faz pelo WhatsApp e Instagram

@@ -86,7 +86,7 @@ def cabecalho(texto):
         for linha in m.group(1).splitlines():
             if ":" in linha:
                 k, v = linha.split(":", 1)
-                meta[k.strip()] = v.strip()
+                meta[k.strip()] = v.strip().strip("\"'")
         texto = texto[m.end():]
     return meta, texto
 

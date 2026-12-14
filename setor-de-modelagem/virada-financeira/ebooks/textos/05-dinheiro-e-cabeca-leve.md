@@ -34,6 +34,8 @@ Muita gente esconde dívida até do marido, da mãe, da melhor amiga. A vergonha
 
 Pense assim: dívida é uma situação, não é quem você é. Ela pode ter vindo de desemprego, doença, separação, um mês ruim que virou três. Juros altos fazem uma conta pequena crescer rápido. Isso acontece com muita gente boa e trabalhadora.
 
+Repare também na conversa que você tem com você mesma. "Eu sou um desastre", "eu nunca vou sair disso". Se uma amiga falasse assim dela, você não deixaria. Troque por algo mais justo: "Eu estou numa fase difícil e estou aprendendo a organizar".
+
 Você não precisa contar para todo mundo. Mas escolher uma pessoa de confiança para dividir o peso já ajuda bastante. E falar com a empresa credora, que é quem você deve, não é humilhação. É negociação, e eles estão acostumados com isso.
 
 > **Faça agora:** escreva uma frase gentil para você, como diria para uma amiga na mesma situação. Guarde na capinha do celular.
@@ -89,6 +91,10 @@ Criança percebe quando o dinheiro está curto, mesmo sem ninguém falar. O sil�
 
 Não precisa contar valores nem passar o peso para eles. Dá para falar de um jeito simples: "Este mês a gente está guardando dinheiro para pagar umas contas, então vamos passear em lugar de graça". Criança entende mais do que a gente imagina, e aprende com o exemplo.
 
+Dá até para chamar os filhos para ajudar. Eles podem escolher a marca mais barata no mercado, apagar a luz do quarto vazio ou ajudar a montar um cofrinho para um passeio da família. Assim o aperto vira um projeto da casa, e não um segredo que pesa só em você.
+
+Também ajuda falar das próprias emoções sem drama: "A mamãe ficou preocupada com uma conta, mas já está resolvendo". A criança aprende que preocupação existe e que dá para lidar com ela.
+
 Com pais, irmãos e outros parentes, vale o mesmo cuidado. Se alguém sempre pede dinheiro emprestado e isso está apertando você, é direito seu dizer não, com carinho e firmeza: "Agora não consigo, estou organizando as minhas contas".
 
 > **Faça agora:** escreva a frase que você vai usar na próxima vez que precisar dizer não a um pedido de dinheiro.
@@ -123,6 +129,10 @@ Uma ajuda simples é o **papel da cabeceira**. Antes de dormir, escreva:
 Quando a preocupação voltar no meio da noite, lembre: "Já está anotado. Amanhã eu cuido". Não resolve tudo, mas ajuda a mente a soltar.
 
 Evite também abrir o aplicativo do banco ou ler cobrança deitada na cama. Deixe para a manhã, depois do café.
+
+Outra coisa que ajuda é ter um plano, mesmo que simples. Saber "dia 10 eu pago a luz, dia 15 eu ligo para negociar o cartão" dá à cabeça um caminho. A preocupação sem plano fica rodando. A preocupação com plano tem hora marcada.
+
+E cuide do básico, que também conta: comer direito, beber água, andar um pouco durante o dia e diminuir o celular antes de deitar. Parece pouco, mas uma cabeça descansada decide melhor sobre dinheiro.
 
 Se mesmo assim o sono não vem por várias semanas, procure a UBS. Dormir mal por muito tempo merece cuidado de profissional.
 
