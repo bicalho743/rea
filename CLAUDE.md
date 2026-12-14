@@ -82,7 +82,7 @@ conta nem nada pessoal.
   Fonte em `setor-de-modelagem/virada-financeira/` (`ferramentas/gerar_planilhas.py`,
   `gerar_pdfs.py` + `imprimir.cjs`, textos em `ebooks/textos/`); arquivos prontos ficam fora
   do git (`planilhas/`, `entrega/`). Artes da área de membros em `area-membros/`.
-  Página de vendas em `frei-miguel/viradafinanceira/` ainda com nome antigo e sem checkout.
+  Página de vendas em `virada-financeira/site/dinheiro-em-ordem/` (nome novo, falta o link do checkout).
   Quadrinho "Planilha" do Frei Miguel: 8 quadros prontos em `frei-miguel/quadrinho/`.
 
 **Modelos de imagem (01/12)**
