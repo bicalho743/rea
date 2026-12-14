@@ -77,6 +77,14 @@ conta nem nada pessoal.
   IA ligado, sem prometer milagre, sem pedir doação. Falta: métricas reais
   (o conector Upload-Post pediu login de novo em 02/12).
 
+- **Dinheiro em Ordem (14/12, produto próprio da Vida em Método):** kit com 7 planilhas,
+  3 desafios para imprimir, 6 e-books (5 de leitura + Planner Semana em Ordem) e 2 bônus.
+  Fonte em `setor-de-modelagem/virada-financeira/` (`ferramentas/gerar_planilhas.py`,
+  `gerar_pdfs.py` + `imprimir.cjs`, textos em `ebooks/textos/`); arquivos prontos ficam fora
+  do git (`planilhas/`, `entrega/`). Artes da área de membros em `area-membros/`.
+  Página de vendas em `frei-miguel/viradafinanceira/` ainda com nome antigo e sem checkout.
+  Quadrinho "Planilha" do Frei Miguel: 8 quadros prontos em `frei-miguel/quadrinho/`.
+
 **Modelos de imagem (01/12)**
 - Moda praia (biquíni) com foto de referência: o **Nano Banana 2** falhou com a
   Clara (créditos devolvidos); o **Seedream 4.5** (`seedream-v4-5`, 3 créditos,
