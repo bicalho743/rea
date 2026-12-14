@@ -63,5 +63,5 @@ planilha: o perfil só publica.
 ## Links gerados (quadros 4 a 7)
 - 4: https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/8a482f64-b0a9-495d-9eb3-93278c636c51.png
 - 5: https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/72975d5d-c7e4-4833-ae51-97a20098bde8.png
-- 6: gerando (id 6b2062bf6a93b8b2b11c314b)
-- 7: gerando (id 6b2062f2a72d0896c399855b)
+- 6: https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/61d3b35d-aaf7-4835-bba3-d19829779b17.png
+- 7: https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/a965482d-78e1-4f59-bd81-072503255317.png
