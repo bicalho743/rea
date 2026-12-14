@@ -1,4 +1,4 @@
-# Quadrinho "Planilha" (perfil do Frei Miguel, orgânico) — rascunho 12/12/2026
+# Quadrinho "Planilha" (perfil do Frei Miguel, orgânico, 1 por semana) — rascunho 12/12/2026
 
 Carrossel de 8 quadros, 4:5 (1080×1350), estilo HQ digital (contorno grosso,
 cores quentes, casa brasileira simples, personagens comuns). **História original**
@@ -14,8 +14,13 @@ planilha: o perfil só publica.
 
 ## Quadros
 
-1. Cozinha, 23h, luz amarela. Dona Neide faz contas num caderno rasurado.
-   Caio: "MÃE, AINDA ACORDADA?" / Neide: "SÓ FECHANDO AS CONTAS, FILHO. VAI DORMIR."
+1. Cozinha, 23h, luz amarela. Dona Neide **chorando escondida** sobre o caderno de
+   contas. Caio na porta: "MÃE… POR QUE A SENHORA TÁ CHORANDO?" / Neide: "NÃO É
+   NADA, FILHO. VOLTA PRA CAMA." (gancho mais forte, trocado em 14/12)
+   **Gerado (GPT Image 2.5 Flare, 4:5, 3 cr):**
+   https://cdn.kairogen.ai/gallery/images/6a8c9aab38abea40bd3697e3/9df21b8d-e28a-4836-b15a-857f830dd07f.png
+   Usar esta imagem como referência (rosto da Neide e do Caio, cozinha) nos
+   quadros seguintes.
 2. Close no caderno: "LUZ", "ALUGUEL", "FIADO DO MERCADO", números riscados.
    Caio olhando de longe, preocupado.
 3. Quarto, Caio deitado olhando o teto: "ELA NUNCA ME DISSE QUE TAVA ASSIM…"
