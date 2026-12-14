@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Virada Financeira · Vida em Método</title>
+<meta name="description" content="Em 14 dias, saiba para onde vai o seu dinheiro. Kit com 6 planilhas prontas e 2 bônus.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ===== Troque só aqui ===== */
+:root{
+  --verde:#14532d; --verde-2:#166534; --menta:#dcfce7;
+  --creme:#fbf7ef; --papel:#ffffff; --tinta:#1c1917; --cinza:#57534e;
+  --ouro:#d97706; --ouro-2:#f59e0b; --linha:#e7e0d2;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--creme);color:var(--tinta);font:16px/1.55 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15}
+.wrap{max-width:560px;margin:0 auto;padding:0 18px}
+.marca{text-align:center;padding:18px 0 0;font-weight:700;letter-spacing:.18em;font-size:12px;color:var(--verde)}
+.marca span{color:var(--ouro)}
+
+/* topo */
+.hero{padding:28px 0 8px;text-align:center}
+.selo{display:inline-block;background:var(--menta);color:var(--verde);font-weight:700;font-size:12px;letter-spacing:.08em;padding:6px 12px;border-radius:99px;margin-bottom:16px}
+.hero h1{font-size:clamp(30px,8vw,44px);font-weight:800}
+.hero h1 em{font-style:normal;color:var(--verde);background:linear-gradient(transparent 62%,#fde68a 62%)}
+.hero p.sub{margin:14px auto 0;max-width:30em;color:var(--cinza);font-size:17px}
+.dias{list-style:none;margin:22px 0 4px;text-align:left;background:var(--papel);border:1px solid var(--linha);border-radius:16px;padding:6px 16px}
+.dias li{padding:11px 0 11px 30px;position:relative;border-bottom:1px dashed var(--linha)}
+.dias li:last-child{border:0}
+.dias li:before{content:"";position:absolute;left:0;top:14px;width:18px;height:18px;border-radius:50%;background:var(--verde) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/12px no-repeat}
+
+.btn{display:block;width:100%;border:0;cursor:pointer;text-align:center;text-decoration:none;font:700 17px Inter,sans-serif;letter-spacing:.02em;color:#fff;background:var(--verde);padding:18px 20px;border-radius:14px;box-shadow:0 6px 0 #0b3b1f;transition:transform .08s,box-shadow .08s;margin-top:22px}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 #0b3b1f}
+.btn.ouro{background:var(--ouro);box-shadow:0 6px 0 #92400e}
+.btn.ouro:active{box-shadow:0 2px 0 #92400e}
+.miudo{font-size:13px;color:var(--cinza);text-align:center;margin-top:12px}
+
+/* quiz */
+.etapa{display:none;padding:26px 0 10px;animation:entra .35s ease}
+.etapa.ativa{display:block}
+@keyframes entra{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.barra{height:8px;background:var(--linha);border-radius:99px;overflow:hidden;margin-bottom:8px}
+.barra i{display:block;height:100%;background:var(--ouro-2);border-radius:99px;transition:width .4s}
+.passo{font-size:13px;font-weight:600;color:var(--cinza)}
+.etapa h2{font-size:25px;margin:12px 0 6px}
+.etapa .dica{color:var(--cinza);font-size:15px;margin-bottom:16px}
+.op{display:flex;gap:12px;align-items:center;width:100%;text-align:left;background:var(--papel);border:2px solid var(--linha);border-radius:14px;padding:15px 16px;margin:10px 0;font:600 16px Inter,sans-serif;color:var(--tinta);cursor:pointer;transition:border-color .15s,background .15s}
+.op:hover{border-color:var(--verde-2)}
+.op.marcada{border-color:var(--verde);background:var(--menta)}
+.op b{font-size:22px;line-height:1}
+
+.carregando{text-align:center;padding:60px 0}
+.roda{width:54px;height:54px;border-radius:50%;border:6px solid var(--linha);border-top-color:var(--verde);margin:0 auto 18px;animation:gira 1s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+
+/* oferta */
+.plano{background:var(--verde);color:#fff;border-radius:20px;padding:24px 20px;margin-top:6px}
+.plano small{color:#bbf7d0;font-weight:700;letter-spacing:.1em;font-size:12px}
+.plano h2{font-size:26px;margin:8px 0 10px}
+.plano p{color:#dcfce7}
+.plano strong{color:#fde68a}
+h2.secao{font-size:26px;margin:34px 0 6px;text-align:center}
+p.secao{text-align:center;color:var(--cinza);margin-bottom:14px}
+.item{background:var(--papel);border:1px solid var(--linha);border-radius:16px;padding:16px;margin:12px 0;display:flex;gap:14px}
+.item .ic{flex:0 0 46px;height:46px;border-radius:12px;background:var(--menta);display:grid;place-items:center;font-size:22px}
+.item h3{font-family:Inter,sans-serif;font-size:16px;font-weight:700}
+.item p{color:var(--cinza);font-size:14.5px;margin-top:3px}
+.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--ouro);margin-bottom:2px}
+.item.destaque{border:2px solid var(--verde)}
+.item.foco{border:2px solid var(--ouro-2);background:#fffbeb}
+.item.bonus .ic{background:#fef3c7}
+
+.preco{background:var(--papel);border:2px dashed var(--ouro-2);border-radius:20px;padding:24px 18px;text-align:center;margin:26px 0 8px}
+.preco .de{color:var(--cinza);text-decoration:line-through}
+.preco .por{font-family:Fraunces,serif;font-weight:800;font-size:54px;color:var(--verde);line-height:1.05;margin:4px 0}
+.preco .por sup{font-size:22px;vertical-align:top;position:relative;top:10px}
+.preco .dia{font-weight:600}
+.garantia{display:flex;gap:16px;align-items:center;background:var(--papel);border:1px solid var(--linha);border-radius:16px;padding:18px;margin:26px 0}
+.garantia .carimbo{flex:0 0 84px;height:84px;border-radius:50%;background:var(--ouro);color:#fff;display:grid;place-items:center;text-align:center;font-weight:800;font-size:12px;line-height:1.1;box-shadow:inset 0 0 0 4px #fff,0 0 0 3px var(--ouro)}
+.garantia .carimbo b{display:block;font-family:Fraunces,serif;font-size:30px}
+details{background:var(--papel);border:1px solid var(--linha);border-radius:14px;margin:10px 0;padding:0 16px}
+summary{cursor:pointer;font-weight:700;padding:15px 0;list-style:none;position:relative;padding-right:24px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:0;top:12px;font-size:22px;color:var(--verde)}
+details[open] summary:after{content:"–"}
+details p{padding:0 0 15px;color:var(--cinza)}
+footer{text-align:center;color:var(--cinza);font-size:12.5px;padding:36px 0 40px}
+footer a{color:inherit}
+.fixo{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(251,247,239,.94);backdrop-filter:blur(6px);border-top:1px solid var(--linha);transform:translateY(110%);transition:transform .3s}
+.fixo.mostra{transform:none}
+.fixo .btn{margin:0 auto;max-width:528px;padding:15px}
+</style>
+</head>
+<body>
+<div class="marca">VIDA EM <span>MÉTODO</span></div>
+<main class="wrap">
+
+  <!-- 0. Abertura -->
+  <section class="etapa ativa" id="e0">
+    <div class="hero">
+      <span class="selo">DESAFIO DE 14 DIAS</span>
+      <h1>Termine o mês sabendo <em>para onde foi cada real</em></h1>
+      <p class="sub">Responda 4 perguntas rápidas e veja qual parte do kit resolve primeiro o seu aperto.</p>
+    </div>
+    <ul class="dias">
+      <li>Em 14 dias, a bagunça vira lista</li>
+      <li>Você vê o que pesa no orçamento da casa</li>
+      <li>As dívidas ganham ordem para serem pagas</li>
+      <li>O cartão deixa de ser surpresa na fatura</li>
+      <li>Sobra começa a ter destino: reserva</li>
+    </ul>
+    <button class="btn ouro" data-ir="1">QUERO FAZER O TESTE</button>
+    <p class="miudo">Leva menos de 1 minuto.</p>
+  </section>
+
+  <!-- 1 -->
+  <section class="etapa" id="e1">
+    <div class="barra"><i style="width:25%"></i></div><span class="passo">Pergunta 1 de 4</span>
+    <h2>Hoje, o que mais aperta o seu dinheiro?</h2>
+    <p class="dica">Escolha a que mais parece com a sua vida.</p>
+    <button class="op" data-dor="cartao"><b>💳</b>A fatura do cartão sempre assusta</button>
+    <button class="op" data-dor="casa"><b>🏠</b>O dinheiro da casa some e eu não sei onde</button>
+    <button class="op" data-dor="dividas"><b>📌</b>Tenho dívidas que não diminuem</button>
+    <button class="op" data-dor="ano"><b>📅</b>Vivo apagando incêndio, sem planejar</button>
+  </section>
+
+  <!-- 2 -->
+  <section class="etapa" id="e2">
+    <div class="barra"><i style="width:50%"></i></div><span class="passo">Pergunta 2 de 4</span>
+    <h2>Você já tentou anotar os gastos num caderno ou no celular?</h2>
+    <p class="dica">Sem julgamento. Quase todo mundo já tentou.</p>
+    <button class="op"><b>📓</b>Já, mas desisti em poucos dias</button>
+    <button class="op"><b>🙈</b>Nunca tentei de verdade</button>
+    <button class="op"><b>🔁</b>Anoto, mas não sei o que fazer com os números</button>
+  </section>
+
+  <!-- 3 -->
+  <section class="etapa" id="e3">
+    <div class="barra"><i style="width:75%"></i></div><span class="passo">Pergunta 3 de 4</span>
+    <h2>Se tudo estivesse num lugar só, já com as contas prontas, ajudaria?</h2>
+    <p class="dica">Gastos, dívidas, cartão e reserva, lado a lado.</p>
+    <button class="op"><b>🙌</b>Ajudaria muito</button>
+    <button class="op"><b>🤔</b>Acho que sim</button>
+  </section>
+
+  <!-- 4 -->
+  <section class="etapa" id="e4">
+    <div class="barra"><i style="width:100%"></i></div><span class="passo">Pergunta 4 de 4</span>
+    <h2>Quanto tempo por dia você consegue dedicar a isso?</h2>
+    <p class="dica">O desafio foi pensado para caber numa rotina corrida.</p>
+    <button class="op"><b>⏱️</b>5 minutos</button>
+    <button class="op"><b>☕</b>10 a 15 minutos</button>
+    <button class="op"><b>📚</b>Mais que isso</button>
+  </section>
+
+  <!-- analisando -->
+  <section class="etapa" id="e5">
+    <div class="carregando">
+      <div class="roda"></div>
+      <h2 style="font-size:22px">Montando o seu plano…</h2>
+      <p class="miudo">Separando o que você precisa ver primeiro.</p>
+    </div>
+  </section>
+
+  <!-- 6. Oferta -->
+  <section class="etapa" id="e6">
+    <div class="plano">
+      <small>SEU PLANO ESTÁ PRONTO</small>
+      <h2 id="plano-titulo">Comece pelo que mais aperta</h2>
+      <p id="plano-texto">Você não precisa de mais força de vontade. Precisa enxergar os números num lugar só.</p>
+    </div>
+
+    <h2 class="secao">O que vem no kit</h2>
+    <p class="secao">6 planilhas prontas. Você só preenche; as contas são feitas sozinhas.</p>
+
+    <div class="item destaque" data-kit="base"><div class="ic">📊</div><div><span class="tag">PRINCIPAL</span><h3>Controle Financeiro Mensal</h3><p>Entradas, saídas e quanto sobra, mês a mês, sem fazer conta na mão.</p></div></div>
+    <div class="item" data-kit="casa"><div class="ic">🏠</div><div><h3>Gastos da Casa</h3><p>Mercado, luz, água, gás e farmácia separados. Você vê o vazamento.</p></div></div>
+    <div class="item" data-kit="dividas"><div class="ic">📌</div><div><h3>Controle de Dívidas</h3><p>Todas as dívidas numa lista, com ordem de pagamento definida.</p></div></div>
+    <div class="item" data-kit="ano"><div class="ic">📅</div><div><h3>Planejamento do Ano</h3><p>IPVA, IPTU, material escolar e Natal previstos antes de chegar.</p></div></div>
+    <div class="item" data-kit="cartao"><div class="ic">💳</div><div><h3>Cartão de Crédito</h3><p>Quanto do limite já foi e quanto vem na próxima fatura.</p></div></div>
+    <div class="item" data-kit="reserva"><div class="ic">🌱</div><div><h3>Reserva e Investimentos</h3><p>Para a sobra ter destino e o dinheiro começar a trabalhar a seu favor.</p></div></div>
+
+    <h2 class="secao">E de presente</h2>
+    <div class="item bonus"><div class="ic">✅</div><div><span class="tag">BÔNUS 1</span><h3>Checklist de 7 dias para organizar o dinheiro</h3><p>Um passo por dia, para não travar no começo.</p></div></div>
+    <div class="item bonus"><div class="ic">🧭</div><div><span class="tag">BÔNUS 2</span><h3>Guia rápido para sair das dívidas</h3><p>Qual dívida pagar primeiro e como negociar o resto.</p></div></div>
+
+    <div class="preco" id="preco">
+      <div class="de">De R$ 197,00</div>
+      <div class="por"><sup>R$</sup>29,90</div>
+      <div class="dia">Menos de R$ 1 por dia do desafio</div>
+      <p class="miudo">Pagamento único · acesso imediato por e-mail</p>
+      <a class="btn ouro" data-checkout href="#">QUERO O KIT COMPLETO</a>
+      <p class="miudo">Pix ou cartão · ambiente seguro da Kiwify</p>
+    </div>
+
+    <div class="garantia">
+      <div class="carimbo"><div><b>7</b>DIAS</div></div>
+      <div><h3 style="font-family:Inter,sans-serif;font-size:17px">Garantia de 7 dias</h3><p style="color:var(--cinza);font-size:14.5px">Se não servir para você, peça o reembolso dentro de 7 dias e recebe todo o valor de volta.</p></div>
+    </div>
+
+    <h2 class="secao">Dúvidas comuns</h2>
+    <details><summary>Como recebo as planilhas?</summary><p>Assim que o pagamento é confirmado, chega um e-mail com o acesso a todo o material.</p></details>
+    <details><summary>Preciso ter Excel?</summary><p>Não necessariamente. Junto vem um tutorial passo a passo, e as planilhas também estão disponíveis em PDF.</p></details>
+    <details><summary>Preciso saber fórmulas?</summary><p>Não. Está tudo pronto e automatizado: você só preenche os valores.</p></details>
+    <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. Pediu dentro do prazo, recebe o dinheiro de volta.</p></details>
+    <details><summary>O pagamento é seguro?</summary><p>Sim. A compra é feita na Kiwify, plataforma de pagamento conhecida no Brasil.</p></details>
+
+    <a class="btn" data-checkout href="#">COMEÇAR MINHA VIRADA HOJE</a>
+  </section>
+
+  <footer>
+    Vida em Método · vidaemmetodo.com.br<br>
+    Este site não tem vínculo com o Facebook, Instagram ou TikTok.<br>
+    Os resultados dependem do uso de cada pessoa.
+  </footer>
+</main>
+
+<div class="fixo" id="fixo"><a class="btn ouro" data-checkout href="#">GARANTIR POR R$ 29,90</a></div>
+
+<script>
+/* ===== COLE AQUI O SEU LINK DE AFILIADO DA KIWIFY ===== */
+var CHECKOUT = "COLE_AQUI_O_SEU_LINK";
+
+var planos = {
+  cartao:  ["Comece pelo cartão", "A fatura assusta porque ninguém mostra o total antes de fechar. A planilha do <strong>Cartão de Crédito</strong> resolve isso no primeiro dia."],
+  casa:    ["Comece pelos gastos da casa", "O dinheiro não some: ele escapa em pequenos gastos. A planilha <strong>Gastos da Casa</strong> mostra exatamente onde."],
+  dividas: ["Comece pelas dívidas", "Dívida sem ordem não diminui. A planilha <strong>Controle de Dívidas</strong> define qual pagar primeiro."],
+  ano:     ["Comece pelo ano inteiro", "Quem só apaga incêndio é pego pelas contas que vêm uma vez por ano. O <strong>Planejamento do Ano</strong> coloca tudo no calendário."]
+};
+var dor = null;
+
+function ir(n){
+  document.querySelectorAll(".etapa").forEach(function(e){e.classList.remove("ativa")});
+  document.getElementById("e"+n).classList.add("ativa");
+  window.scrollTo({top:0,behavior:"smooth"});
+  if(n===5){ setTimeout(function(){ montar(); ir(6); }, 2200); }
+}
+function montar(){
+  if(dor && planos[dor]){
+    document.getElementById("plano-titulo").textContent = planos[dor][0];
+    document.getElementById("plano-texto").innerHTML = planos[dor][1];
+    var it = document.querySelector('.item[data-kit="'+dor+'"]');
+    if(it){ it.classList.add("foco"); var t=document.createElement("span"); t.className="tag"; t.textContent="COMECE POR AQUI"; it.querySelector("div:last-child").prepend(t); }
+  }
+  var fixo=document.getElementById("fixo");
+  window.addEventListener("scroll",function(){
+    var p=document.getElementById("preco").getBoundingClientRect();
+    fixo.classList.toggle("mostra", window.scrollY>400 && (p.top>innerHeight || p.bottom<0));
+  });
+}
+document.querySelector("[data-ir]").onclick=function(){ir(1)};
+document.querySelectorAll(".etapa .op").forEach(function(b){
+  b.onclick=function(){
+    var sec=b.closest(".etapa"), n=+sec.id.slice(1);
+    sec.querySelectorAll(".op").forEach(function(o){o.classList.remove("marcada")});
+    b.classList.add("marcada");
+    if(b.dataset.dor) dor=b.dataset.dor;
+    setTimeout(function(){ ir(n+1) }, 280);
+  };
+});
+document.querySelectorAll("[data-checkout]").forEach(function(a){
+  a.href = CHECKOUT;
+  a.onclick = function(e){ if(CHECKOUT.indexOf("http")!==0){ e.preventDefault(); alert("Falta colar o link de afiliado no topo do script."); } };
+});
+</script>
+</body>
+</html>
