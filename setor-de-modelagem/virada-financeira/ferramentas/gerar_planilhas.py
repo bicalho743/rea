@@ -64,7 +64,7 @@ def topo(ws, ncols, titulo, frase, passos):
     for col in range(2, ncols + 1):
         ws.cell(1, col).fill = fill(VERDE)
     ws.merge_cells(start_row=2, start_column=1, end_row=2, end_column=ncols)
-    c = ws.cell(2, 1, frase)
+    c = ws.cell(2, 1, f"{frase}   |   Dinheiro em Ordem · Vida em Método")
     c.font = Font(italic=True, size=11, color=BRANCO)
     c.alignment = Alignment(indent=1, vertical="center")
     for col in range(1, ncols + 1):
